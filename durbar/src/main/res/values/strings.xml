@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Durbar</string>
+    <string name="share_post_label">Durbar Post</string>
+    <string name="share_messages_label">Durbar Messages</string>
+    <string name="tagline">For your higher education</string>
+    <string name="welcome_title_1">Welcome to</string>
+    <string name="welcome_title_2">Durbar</string>
+    <string name="welcome_subtitle">Please enter your email and password to access your account.</string>
+    <string name="login_btn">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="email_hint">Email address</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="secure_login">Secure Login</string>
+    <string name="logout">Logout</string>
+    <string name="i_am_student">I\'m Student</string>
+    <string name="i_am_professor">I\'m Professor</string>
+    <string name="choose_role_title">Who are you?</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="dob_hint">Date of Birth</string>
+    <string name="save_continue">Save &amp; Continue</string>
+    <string name="access_token_hint">Enter Access Token</string>
+    <string name="verify_token">Verify Token</string>
+    <string name="choose_subject">Choose Subject</string>
+    <string name="select_gender">Select Gender</string>
+    <string name="loading_user_name">Loading…</string>
+    <string name="drawer_section_a">Quick Action</string>
+    <string name="drawer_posts">Posts</string>
+    <string name="drawer_students">Students</string>
+    <string name="drawer_account_center">Account Center</string>
+    <string name="drawer_section_app_info">App info</string>
+    <string name="drawer_app_version">App version</string>
+    <string name="drawer_check_update">Check for update</string>
+    <string name="drawer_help_support">Help &amp; Support</string>
+    <string name="drawer_website">Website</string>
+</resources>

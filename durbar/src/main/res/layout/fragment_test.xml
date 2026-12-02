@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:paddingEnd="20dp"
+     android:background="@color/white"
+     android:orientation="vertical"
+     android:paddingBottom="24dp"
+     android:paddingStart="20dp">
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:textSize="16sp"
+         android:textColor="#8A94AD"
+         android:id="@+id/tvProgress"
+         android:textStyle="bold" />
+
+    <ProgressBar
+         android:layout_height="6dp"
+         android:layout_width="match_parent"
+         android:maxHeight="6dp"
+         android:minHeight="6dp"
+         style="?android:attr/progressBarStyleHorizontal"
+         android:layout_marginTop="10dp"
+         android:progressDrawable="@drawable/progress_test_timer"
+         android:id="@+id/progressTimer" />
+
+    <ScrollView
+         android:layout_height="0dp"
+         android:layout_width="match_parent"
+         android:fillViewport="true"
+         android:layout_marginTop="22dp"
+         android:layout_weight="1"
+         android:overScrollMode="never">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:orientation="vertical">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:textSize="22sp"
+                 android:textColor="@color/navy_blue"
+                 android:lineSpacingExtra="4dp"
+                 android:id="@+id/tvTestQuestion"
+                 android:textStyle="bold" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:visibility="gone"
+                 android:orientation="horizontal"
+                 android:layout_marginTop="14dp"
+                 android:id="@+id/llTestPhotos">
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:orientation="vertical"
+                 android:layout_marginTop="8dp"
+                 android:id="@+id/llOptions">
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <TextView
+         android:layout_height="58dp"
+         android:layout_width="match_parent"
+         android:drawablePadding="10dp"
+         android:clickable="true"
+         android:elevation="6dp"
+         android:drawableEnd="@drawable/ic_arrow_forward"
+         android:textSize="18sp"
+         android:textColor="@color/white"
+         android:paddingStart="24dp"
+         android:layout_marginTop="16dp"
+         android:drawableTint="@color/white"
+         android:focusable="true"
+         android:foreground="?attr/selectableItemBackground"
+         android:paddingEnd="24dp"
+         android:background="@drawable/bg_test_next"
+         android:gravity="center"
+         android:id="@+id/btnNext"
+         android:text="Next"
+         android:textStyle="bold" />
+
+</LinearLayout>

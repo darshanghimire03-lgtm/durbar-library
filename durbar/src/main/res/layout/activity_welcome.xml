@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="#F8FBFF">
+
+    <androidx.core.widget.NestedScrollView
+         android:layout_height="match_parent"
+         android:layout_width="match_parent"
+         android:fillViewport="true"
+         android:overScrollMode="never">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+             android:layout_height="match_parent"
+             android:layout_width="match_parent">
+
+            <ImageView
+                 android:layout_height="260dp"
+                 android:layout_width="0dp"
+                 android:scaleType="fitXY"
+                 android:src="@drawable/welcome_header_bg"
+                 app:layout_constraintTop_toTopOf="parent"
+                 app:layout_constraintStart_toStartOf="parent"
+                 app:layout_constraintEnd_toEndOf="parent"
+                 android:id="@+id/ivHeader" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 app:layout_constraintTop_toTopOf="parent"
+                 app:layout_constraintStart_toStartOf="parent"
+                 android:textSize="40sp"
+                 android:textColor="#0B1F5C"
+                 android:layout_marginTop="118dp"
+                 android:layout_marginStart="43dp"
+                 android:id="@+id/tvTitle"
+                 android:text="@string/login_btn"
+                 android:textStyle="bold" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 app:layout_constraintStart_toStartOf="@id/tvTitle"
+                 android:textSize="15sp"
+                 android:textColor="#8A93B0"
+                 android:layout_marginTop="4dp"
+                 app:layout_constraintTop_toBottomOf="@id/tvTitle"
+                 android:id="@+id/tvSubtitle"
+                 android:text="Access your account to continue" />
+
+            <LinearLayout
+                 android:layout_height="56dp"
+                 android:layout_width="0dp"
+                 android:layout_marginEnd="28dp"
+                 android:orientation="horizontal"
+                 android:paddingStart="9dp"
+                 android:layout_marginTop="44dp"
+                 android:layout_marginStart="28dp"
+                 app:layout_constraintTop_toBottomOf="@id/ivHeader"
+                 android:paddingEnd="16dp"
+                 android:background="@drawable/welcome_input_bg"
+                 android:gravity="center_vertical"
+                 app:layout_constraintStart_toStartOf="parent"
+                 app:layout_constraintEnd_toEndOf="parent"
+                 android:id="@+id/emailContainer">
+
+                <FrameLayout
+                     android:layout_height="38dp"
+                     android:layout_width="38dp"
+                     android:background="@drawable/welcome_icon_bg">
+
+                    <ImageView
+                         android:layout_height="20dp"
+                         android:layout_width="20dp"
+                         android:src="@drawable/ic_email"
+                         app:tint="#2F6FE0"
+                         android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <EditText
+                     android:layout_height="wrap_content"
+                     android:layout_width="0dp"
+                     android:padding="0dp"
+                     android:textSize="16sp"
+                     android:textColor="#0B1F5C"
+                     android:layout_marginStart="16dp"
+                     android:background="@null"
+                     android:hint="@string/email_hint"
+                     android:textColorHint="#8E98B5"
+                     android:maxLines="1"
+                     android:layout_weight="1"
+                     android:inputType="textEmailAddress"
+                     android:id="@+id/etEmail" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="56dp"
+                 android:layout_width="0dp"
+                 android:paddingEnd="12dp"
+                 android:background="@drawable/welcome_input_bg"
+                 android:gravity="center_vertical"
+                 android:orientation="horizontal"
+                 app:layout_constraintStart_toStartOf="@id/emailContainer"
+                 app:layout_constraintEnd_toEndOf="@id/emailContainer"
+                 android:paddingStart="9dp"
+                 android:layout_marginTop="18dp"
+                 app:layout_constraintTop_toBottomOf="@id/emailContainer"
+                 android:id="@+id/passwordContainer">
+
+                <FrameLayout
+                     android:layout_height="38dp"
+                     android:layout_width="38dp"
+                     android:background="@drawable/welcome_icon_bg">
+
+                    <ImageView
+                         android:layout_height="20dp"
+                         android:layout_width="20dp"
+                         android:src="@drawable/ic_lock"
+                         app:tint="#2F6FE0"
+                         android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <EditText
+                     android:layout_height="wrap_content"
+                     android:layout_width="0dp"
+                     android:padding="0dp"
+                     android:textSize="16sp"
+                     android:textColor="#0B1F5C"
+                     android:layout_marginStart="16dp"
+                     android:background="@null"
+                     android:hint="@string/password_hint"
+                     android:textColorHint="#8E98B5"
+                     android:maxLines="1"
+                     android:layout_weight="1"
+                     android:inputType="textPassword"
+                     android:id="@+id/etPassword" />
+
+                <ImageView
+                     android:layout_height="34dp"
+                     android:layout_width="34dp"
+                     android:contentDescription="Toggle password visibility"
+                     android:src="@drawable/ic_eye_closed"
+                     android:padding="6dp"
+                     app:tint="#7C879F"
+                     android:id="@+id/ivTogglePassword" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                 android:layout_height="54dp"
+                 android:layout_width="0dp"
+                 app:backgroundTint="#3B7BE8"
+                 android:textSize="17sp"
+                 android:stateListAnimator="@null"
+                 app:iconTint="#FFFFFF"
+                 android:textColor="#FFFFFF"
+                 app:iconPadding="10dp"
+                 android:layout_marginTop="20dp"
+                 app:layout_constraintTop_toBottomOf="@id/passwordContainer"
+                 app:icon="@drawable/ic_arrow_forward"
+                 app:layout_constraintStart_toStartOf="@id/emailContainer"
+                 android:insetTop="0dp"
+                 app:cornerRadius="27dp"
+                 android:textAllCaps="false"
+                 android:insetBottom="0dp"
+                 app:layout_constraintEnd_toEndOf="@id/emailContainer"
+                 android:id="@+id/btnLogin"
+                 android:text="@string/login_btn"
+                 android:textStyle="bold"
+                 app:iconGravity="textStart" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:layout_marginEnd="4dp"
+                 android:gravity="center_vertical"
+                 android:orientation="horizontal"
+                 app:layout_constraintStart_toStartOf="@id/emailContainer"
+                 app:layout_constraintEnd_toEndOf="@id/emailContainer"
+                 android:layout_marginTop="16dp"
+                 android:layout_marginStart="4dp"
+                 app:layout_constraintTop_toBottomOf="@id/btnLogin"
+                 android:id="@+id/dividerRow">
+
+                <View
+                     android:layout_height="1dp"
+                     android:layout_width="0dp"
+                     android:background="#D8E5F8"
+                     android:layout_weight="1" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:layout_marginEnd="16dp"
+                     android:textSize="13sp"
+                     android:textColor="#8A93B0"
+                     android:layout_marginStart="16dp"
+                     android:text="OR"
+                     android:textStyle="bold" />
+
+                <View
+                     android:layout_height="1dp"
+                     android:layout_width="0dp"
+                     android:background="#D8E5F8"
+                     android:layout_weight="1" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="64dp"
+                 android:layout_width="0dp"
+                 android:orientation="horizontal"
+                 android:gravity="center_vertical"
+                 android:paddingStart="12dp"
+                 android:paddingEnd="18dp"
+                 android:clickable="true"
+                 android:focusable="true"
+                 android:visibility="gone"
+                 android:layout_marginTop="16dp"
+                 android:background="@drawable/bg_continue_as_card"
+                 app:layout_constraintTop_toBottomOf="@id/dividerRow"
+                 app:layout_constraintStart_toStartOf="@id/emailContainer"
+                 app:layout_constraintEnd_toEndOf="@id/emailContainer"
+                 android:id="@+id/continueCard">
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                     android:layout_height="42dp"
+                     android:layout_width="42dp"
+                     android:src="@drawable/ic_default_profile"
+                     app:civ_border_width="1.5dp"
+                     app:civ_border_color="#FFFFFF"
+                     android:id="@+id/ivContinueAvatar" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="0dp"
+                     android:layout_weight="1"
+                     android:layout_marginStart="14dp"
+                     android:textSize="16sp"
+                     android:textColor="#0B1F5C"
+                     android:textStyle="bold"
+                     android:maxLines="1"
+                     android:ellipsize="end"
+                     android:id="@+id/tvContinueAs" />
+
+                <ImageView
+                     android:layout_height="22dp"
+                     android:layout_width="22dp"
+                     android:src="@drawable/ic_arrow_forward"
+                     app:tint="#2F6FE0" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                 android:layout_height="54dp"
+                 android:layout_width="0dp"
+                 app:backgroundTint="#FBFDFF"
+                 app:strokeColor="#D8E5F8"
+                 android:textSize="16sp"
+                 app:iconTint="@null"
+                 android:textColor="#0B1F5C"
+                 app:iconPadding="14dp"
+                 android:layout_marginTop="16dp"
+                 app:layout_constraintTop_toBottomOf="@id/continueCard"
+                 app:icon="@drawable/ic_google_logo"
+                 app:layout_constraintStart_toStartOf="@id/emailContainer"
+                 android:insetTop="0dp"
+                 app:cornerRadius="27dp"
+                 android:textAllCaps="false"
+                 app:strokeWidth="1.5dp"
+                 android:insetBottom="0dp"
+                 app:layout_constraintEnd_toEndOf="@id/emailContainer"
+                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                 android:id="@+id/btnGoogleSignIn"
+                 android:text="@string/continue_with_google"
+                 android:textStyle="bold"
+                 app:iconGravity="textStart" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:layout_marginBottom="28dp"
+                 android:orientation="horizontal"
+                 app:layout_constraintStart_toStartOf="parent"
+                 app:layout_constraintEnd_toEndOf="parent"
+                 android:layout_marginTop="40dp"
+                 app:layout_constraintBottom_toBottomOf="parent"
+                 app:layout_constraintVertical_bias="1"
+                 app:layout_constraintTop_toBottomOf="@id/btnGoogleSignIn">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="14sp"
+                     android:textColor="#98A1BC"
+                     android:text="Powered by " />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="14sp"
+                     android:textColor="#2F6FE0"
+                     android:text="Doroi"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <ProgressBar
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:visibility="gone"
+         android:indeterminateTint="#3B7BE8"
+         android:id="@+id/progressBar"
+         android:layout_gravity="center" />
+
+</FrameLayout>

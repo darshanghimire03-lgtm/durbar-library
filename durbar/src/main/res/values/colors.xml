@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1E3A8A</color>
+    <color name="navy_blue">#0A1A3D</color>
+    <color name="satin_blue">#1E3A8A</color>
+    <color name="brand_red">#E53935</color>
+    <color name="light_blue">#8EC5FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="text_hint">#FF9AA0A6</color>
+    <color name="icon_bg_light">#FFEAF1FF</color>
+    <color name="field_border">#FFE0E6F5</color>
+    <color name="gray_stroke">#FFE0E6F5</color>
+    <color name="violet_primary">#7C4DFF</color>
+    <color name="card_divider">#FFD3DCF0</color>
+
+    <color name="notebook_bg">#FBF0DD</color>
+    <color name="notebook_bg_dark">#F5E6CC</color>
+    <color name="notebook_rule_line">#FFE9D9B8</color>
+    <color name="notebook_margin_line">#FFE8B4B4</color>
+    <color name="notebook_hole">#FF3A2E22</color>
+    <color name="notebook_ink">#FF13224D</color>
+    <color name="notebook_ink_soft">#FF3D5080</color>
+    <color name="notebook_sticky">#FFF6E4C8</color>
+    <color name="notebook_sticky_border">#FFE3C79A</color>
+    <color name="notebook_pin">#FFC9A96E</color>
+    <color name="notebook_total_bg">#FFEFE0BF</color>
+
+    <color name="dark_navy">#1B2559</color>
+    <color name="pdf_red">#E53935</color>
+
+    <color name="chat_bg_black">#FF000000</color>
+    <color name="chat_bg_surface">#FF121212</color>
+    <color name="chat_bg_bubble_received">#FF1E1E1E</color>
+    <color name="chat_border_dark">#FF2A2A2A</color>
+    <color name="chat_text_white">#FFFFFFFF</color>
+    <color name="chat_text_gray">#FFA0A0A0</color>
+
+</resources>

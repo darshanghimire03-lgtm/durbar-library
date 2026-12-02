@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:layout_height="52dp"
+     android:layout_width="match_parent"
+     android:clickable="true"
+     android:clipChildren="false"
+     android:clipToPadding="false"
+     android:layout_margin="3dp"
+     android:focusable="true">
+
+    <ImageView
+         android:layout_height="match_parent"
+         android:layout_width="match_parent"
+         android:scaleType="centerCrop"
+         android:visibility="gone"
+         android:importantForAccessibility="no"
+         android:id="@+id/ivCalPhoto" />
+
+    <View
+         android:layout_height="match_parent"
+         android:layout_width="match_parent"
+         android:visibility="gone"
+         android:id="@+id/viewCalBorder" />
+
+    <View
+         android:layout_height="5dp"
+         android:layout_width="5dp"
+         android:layout_gravity="bottom|start"
+         android:layout_marginStart="8dp"
+         android:layout_marginBottom="8dp"
+         android:visibility="gone"
+         android:id="@+id/viewCalDot" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:layout_marginBottom="5dp"
+         android:textSize="17sp"
+         android:id="@+id/tvCalDay"
+         android:layout_gravity="center"
+         android:textStyle="bold" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:layout_marginBottom="5dp"
+         android:layout_marginEnd="7dp"
+         android:textSize="10sp"
+         android:id="@+id/tvCalEng"
+         android:layout_gravity="bottom|end" />
+
+    <ImageView
+         android:layout_height="18dp"
+         android:layout_width="18dp"
+         android:layout_gravity="top|end"
+         android:layout_marginTop="-2dp"
+         android:layout_marginEnd="-3dp"
+         android:padding="4dp"
+         android:src="@drawable/ic_exam_clipboard"
+         android:contentDescription="Exam"
+         android:visibility="gone"
+         android:id="@+id/ivCalExam" />
+
+</FrameLayout>

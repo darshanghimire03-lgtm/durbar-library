@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:tools="http://schemas.android.com/tools"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:layout_marginBottom="10dp"
+     android:layout_marginEnd="10dp"
+     android:background="@drawable/bg_chat_input_pill"
+     android:gravity="bottom"
+     android:orientation="horizontal"
+     android:layout_marginTop="6dp"
+     android:layout_marginStart="10dp"
+     android:id="@+id/chatInputBar">
+
+    <ImageView
+         android:layout_height="40dp"
+         android:layout_width="40dp"
+         android:layout_marginBottom="8dp"
+         android:contentDescription="Attach photo"
+         android:src="@drawable/ic_chat_plus"
+         android:background="?attr/selectableItemBackgroundBorderless"
+         android:clickable="true"
+         android:padding="9dp"
+         android:layout_marginStart="8dp"
+         android:focusable="true"
+         android:id="@+id/ivAttach" />
+
+    <EditText
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         android:layout_marginEnd="4dp"
+         android:textSize="16sp"
+         android:textColor="@color/chat_ink"
+         android:paddingStart="6dp"
+         android:layout_marginStart="4dp"
+         android:paddingEnd="6dp"
+         android:background="@null"
+         android:gravity="center_vertical"
+         android:hint="Message"
+         android:minHeight="56dp"
+         android:textColorHighlight="#4D0B3BFF"
+         android:textColorHint="@color/chat_hint"
+         android:paddingBottom="12dp"
+         android:textCursorDrawable="@drawable/bg_chat_cursor"
+         tools:targetApi="q"
+         android:maxLines="5"
+         android:layout_weight="1"
+         android:inputType="textCapSentences|textMultiLine"
+         android:theme="@style/ChatEditTextTheme"
+         android:id="@+id/etMessage"
+         android:paddingTop="12dp" />
+
+    <ImageView
+         android:layout_height="44dp"
+         android:layout_width="44dp"
+         android:layout_marginBottom="6dp"
+         android:layout_marginEnd="6dp"
+         android:contentDescription="Voice input"
+         android:src="@drawable/ic_chat_mic"
+         android:background="@drawable/bg_chat_send_circle"
+         android:clickable="true"
+         android:padding="10dp"
+         android:layout_marginTop="6dp"
+         android:focusable="true"
+         android:id="@+id/ivSend" />
+
+</LinearLayout>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     xmlns:tools="http://schemas.android.com/tools"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:paddingEnd="16dp"
+     android:background="?attr/selectableItemBackground"
+     android:gravity="center_vertical"
+     android:clickable="true"
+     android:orientation="horizontal"
+     android:paddingBottom="10dp"
+     android:paddingStart="16dp"
+     android:focusable="true"
+     android:id="@+id/rootForwardUser"
+     android:paddingTop="10dp">
+
+    <de.hdodenhof.circleimageview.CircleImageView
+         android:layout_height="46dp"
+         android:layout_width="46dp"
+         android:scaleType="centerCrop"
+         android:src="@drawable/ic_default_profile"
+         app:civ_border_width="1dp"
+         app:civ_border_color="@color/field_border"
+         android:id="@+id/ivForwardUserPhoto" />
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         android:orientation="vertical"
+         android:layout_marginStart="12dp"
+         android:layout_weight="1">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:ellipsize="end"
+             android:textSize="15sp"
+             android:textColor="@color/navy_blue"
+             tools:text="Darshan Ghimire"
+             android:maxLines="1"
+             android:id="@+id/tvForwardUserName"
+             android:textStyle="bold" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:ellipsize="end"
+             android:textSize="12.5sp"
+             android:textColor="@color/text_hint"
+             android:layout_marginTop="2dp"
+             tools:text="Student  •  Section A"
+             android:maxLines="1"
+             android:id="@+id/tvForwardUserSub" />
+
+    </LinearLayout>
+
+    <ImageView
+         android:layout_height="26dp"
+         android:layout_width="26dp"
+         android:src="@drawable/ic_circle_outline"
+         android:importantForAccessibility="no"
+         android:layout_marginStart="8dp"
+         android:id="@+id/ivForwardUserCheck" />
+
+</LinearLayout>

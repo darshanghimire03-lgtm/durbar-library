@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="chat_ink">#FF0B1550</color>
+    <color name="chat_blue">#FF0B3BFF</color>
+    <color name="chat_hint">#FF7E83AC</color>
+    <color name="chat_border">#FFE4E7F5</color>
+
+    <style name="ChatEditTextTheme" parent="ThemeOverlay.AppCompat">
+        <item name="colorAccent">@color/chat_blue</item>
+        <item name="colorControlActivated">@color/chat_blue</item>
+    </style>
+</resources>

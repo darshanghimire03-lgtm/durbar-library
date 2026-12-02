@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:background="@drawable/dialog_rounded_bg"
+     android:padding="24dp">
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         android:textSize="18sp"
+         android:textColor="@color/navy_blue"
+         android:id="@+id/tvDialogTitle"
+         android:text="Assign Subject"
+         android:textStyle="bold" />
+
+    <androidx.recyclerview.widget.RecyclerView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:layout_marginTop="14dp"
+         app:layout_constraintTop_toBottomOf="@id/tvDialogTitle"
+         android:id="@+id/rvSubjectChoices" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:clickable="true"
+         android:padding="10dp"
+         android:textColor="@color/text_hint"
+         android:layout_marginTop="14dp"
+         app:layout_constraintTop_toBottomOf="@id/rvSubjectChoices"
+         android:focusable="true"
+         android:background="?attr/selectableItemBackgroundBorderless"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:id="@+id/btnCancel"
+         android:text="Cancel"
+         android:textStyle="bold" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

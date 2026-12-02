@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="@color/white"
+     android:orientation="vertical">
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:paddingEnd="20dp"
+         android:gravity="center_vertical"
+         android:orientation="horizontal"
+         android:paddingBottom="12dp"
+         android:paddingStart="12dp"
+         android:paddingTop="16dp">
+
+        <ImageView
+             android:layout_height="40dp"
+             android:layout_width="40dp"
+             android:src="@drawable/ic_back_arrow"
+             android:background="@drawable/icon_bg_circle"
+             android:clickable="true"
+             android:padding="10dp"
+             android:focusable="true"
+             android:id="@+id/btnStudentsBack" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:textSize="20sp"
+             android:textColor="@color/navy_blue"
+             android:layout_marginStart="8dp"
+             android:layout_weight="1"
+             android:text="Students"
+             android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <HorizontalScrollView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:scrollbars="none"
+         android:paddingBottom="12dp">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:paddingEnd="12dp"
+             android:orientation="horizontal"
+             android:paddingStart="20dp">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:layout_marginEnd="10dp"
+                 android:clickable="true"
+                 android:textSize="13.5sp"
+                 android:paddingStart="18dp"
+                 android:focusable="true"
+                 android:paddingEnd="18dp"
+                 android:paddingBottom="9dp"
+                 android:id="@+id/filterAll"
+                 android:text="All"
+                 android:textStyle="bold"
+                 android:paddingTop="9dp" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:layout_marginEnd="10dp"
+                 android:clickable="true"
+                 android:textSize="13.5sp"
+                 android:paddingStart="18dp"
+                 android:focusable="true"
+                 android:paddingEnd="18dp"
+                 android:paddingBottom="9dp"
+                 android:id="@+id/filterStudent"
+                 android:text="Student"
+                 android:textStyle="bold"
+                 android:paddingTop="9dp" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:layout_marginEnd="10dp"
+                 android:clickable="true"
+                 android:textSize="13.5sp"
+                 android:paddingStart="18dp"
+                 android:focusable="true"
+                 android:paddingEnd="18dp"
+                 android:paddingBottom="9dp"
+                 android:id="@+id/filterCaptain"
+                 android:text="Captain"
+                 android:textStyle="bold"
+                 android:paddingTop="9dp" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:paddingEnd="18dp"
+                 android:clickable="true"
+                 android:textSize="13.5sp"
+                 android:paddingBottom="9dp"
+                 android:paddingStart="18dp"
+                 android:focusable="true"
+                 android:id="@+id/filterModerator"
+                 android:text="Moderator"
+                 android:textStyle="bold"
+                 android:paddingTop="9dp" />
+
+        </LinearLayout>
+
+    </HorizontalScrollView>
+
+    <View
+         android:layout_height="1dp"
+         android:layout_width="match_parent"
+         android:background="@color/field_border" />
+
+    <androidx.recyclerview.widget.RecyclerView
+         android:layout_height="0dp"
+         android:layout_width="match_parent"
+         android:paddingEnd="20dp"
+         android:paddingBottom="20dp"
+         android:clipToPadding="false"
+         android:paddingStart="20dp"
+         android:layout_weight="1"
+         android:id="@+id/rvStudents"
+         android:paddingTop="14dp" />
+
+    <TextView
+         android:layout_height="0dp"
+         android:layout_width="match_parent"
+         android:visibility="gone"
+         android:gravity="center"
+         android:textSize="14sp"
+         android:textColor="@color/text_hint"
+         android:layout_weight="1"
+         android:id="@+id/tvStudentsEmpty"
+         android:text="No members found" />
+
+</LinearLayout>

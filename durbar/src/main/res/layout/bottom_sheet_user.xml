@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:paddingEnd="16dp"
+     android:orientation="vertical"
+     android:paddingBottom="20dp"
+     android:paddingStart="16dp"
+     android:paddingTop="12dp">
+
+    <View
+         android:layout_height="4dp"
+         android:layout_width="40dp"
+         android:layout_marginBottom="16dp"
+         android:background="@drawable/bg_drag_handle"
+         android:layout_gravity="center_horizontal" />
+
+    <de.hdodenhof.circleimageview.CircleImageView
+         android:layout_height="96dp"
+         android:layout_width="96dp"
+         android:scaleType="centerCrop"
+         android:src="@drawable/ic_default_profile"
+         android:id="@+id/ivUserSheetPhoto"
+         android:layout_gravity="center_horizontal" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:layout_marginEnd="16dp"
+         android:ellipsize="end"
+         android:textSize="20sp"
+         android:textColor="@color/navy_blue"
+         android:layout_marginTop="12dp"
+         android:layout_marginStart="16dp"
+         android:layout_gravity="center_horizontal"
+         android:gravity="center"
+         android:maxLines="2"
+         android:id="@+id/tvUserSheetName"
+         android:textStyle="bold" />
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:gravity="center_vertical"
+         android:orientation="horizontal"
+         android:layout_marginTop="4dp"
+         android:layout_gravity="center_horizontal">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="14sp"
+             android:textColor="@color/text_hint"
+             android:id="@+id/tvUserSheetRole" />
+
+        <ImageView
+             android:layout_height="18dp"
+             android:layout_width="18dp"
+             android:visibility="gone"
+             android:importantForAccessibility="no"
+             android:layout_marginStart="6dp"
+             android:id="@+id/ivUserSheetBadge" />
+
+    </LinearLayout>
+
+    <com.google.android.material.card.MaterialCardView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         app:cardElevation="0dp"
+         app:strokeWidth="0dp"
+         app:cardBackgroundColor="@color/white"
+         android:layout_marginTop="20dp"
+         app:cardCornerRadius="16dp">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:orientation="horizontal"
+             android:paddingBottom="8dp"
+             android:paddingTop="8dp">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:background="?attr/selectableItemBackground"
+                 android:gravity="center_horizontal"
+                 android:clickable="true"
+                 android:padding="10dp"
+                 android:orientation="vertical"
+                 android:layout_weight="1"
+                 android:focusable="true"
+                 android:id="@+id/actionUserMessage">
+
+                <ImageView
+                     android:layout_height="26dp"
+                     android:layout_width="26dp"
+                     android:src="@drawable/ic_comment_outline"
+                     android:importantForAccessibility="no"
+                     app:tint="@color/navy_blue" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="13sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginTop="6dp"
+                     android:text="Message" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:background="?attr/selectableItemBackground"
+                 android:gravity="center_horizontal"
+                 android:clickable="true"
+                 android:padding="10dp"
+                 android:orientation="vertical"
+                 android:layout_weight="1"
+                 android:focusable="true"
+                 android:id="@+id/actionUserCall">
+
+                <ImageView
+                     android:layout_height="26dp"
+                     android:layout_width="26dp"
+                     android:src="@drawable/ic_cd_call"
+                     android:importantForAccessibility="no"
+                     app:tint="@color/navy_blue" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="13sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginTop="6dp"
+                     android:text="Call" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:background="?attr/selectableItemBackground"
+                 android:gravity="center_horizontal"
+                 android:clickable="true"
+                 android:padding="10dp"
+                 android:orientation="vertical"
+                 android:layout_weight="1"
+                 android:focusable="true"
+                 android:id="@+id/actionUserShare">
+
+                <ImageView
+                     android:layout_height="26dp"
+                     android:layout_width="26dp"
+                     android:src="@drawable/ic_cd_share"
+                     android:importantForAccessibility="no"
+                     app:tint="@color/navy_blue" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="13sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginTop="6dp"
+                     android:text="Share" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:visibility="gone"
+         app:cardElevation="0dp"
+         app:strokeWidth="0dp"
+         app:cardBackgroundColor="@color/white"
+         android:layout_marginTop="12dp"
+         app:cardCornerRadius="16dp"
+         android:id="@+id/cardUserAdmin">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:orientation="vertical">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:paddingEnd="16dp"
+                 android:background="?attr/selectableItemBackground"
+                 android:gravity="center_vertical"
+                 android:clickable="true"
+                 android:orientation="horizontal"
+                 android:paddingBottom="14dp"
+                 android:paddingStart="16dp"
+                 android:focusable="true"
+                 android:id="@+id/rowUserAdmin"
+                 android:paddingTop="14dp">
+
+                <ImageView
+                     android:layout_height="24dp"
+                     android:layout_width="24dp"
+                     android:src="@drawable/ic_shield_check"
+                     android:importantForAccessibility="no"
+                     app:tint="@color/navy_blue" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="0dp"
+                     android:textSize="16sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginStart="16dp"
+                     android:layout_weight="1"
+                     android:id="@+id/tvUserAdminLabel"
+                     android:text="Make admin" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:paddingEnd="16dp"
+                 android:background="?attr/selectableItemBackground"
+                 android:gravity="center_vertical"
+                 android:clickable="true"
+                 android:orientation="horizontal"
+                 android:paddingBottom="14dp"
+                 android:paddingStart="16dp"
+                 android:focusable="true"
+                 android:id="@+id/rowUserRemove"
+                 android:paddingTop="14dp">
+
+                <ImageView
+                     android:layout_height="24dp"
+                     android:layout_width="24dp"
+                     android:src="@drawable/ic_logout"
+                     android:importantForAccessibility="no"
+                     app:tint="#FFD93025" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="0dp"
+                     android:textSize="16sp"
+                     android:textColor="#FFD93025"
+                     android:layout_marginStart="16dp"
+                     android:layout_weight="1"
+                     android:text="Remove from group" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

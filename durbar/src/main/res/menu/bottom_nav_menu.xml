@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_nav_home_state"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_chat"
+        android:icon="@drawable/ic_nav_ask_state"
+        android:title="Chat" />
+
+    <item
+        android:id="@+id/nav_subject"
+        android:icon="@drawable/ic_nav_subject_state"
+        android:title="Subject" />
+
+    <item
+        android:id="@+id/nav_mock"
+        android:icon="@drawable/ic_nav_mocktest_state"
+        android:title="Mock" />
+
+    <item
+        android:id="@+id/nav_calendar"
+        android:icon="@drawable/ic_nav_calendar_state"
+        android:title="Calendar" />
+
+</menu>

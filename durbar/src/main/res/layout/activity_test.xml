@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="@color/white">
+
+    <FrameLayout
+         android:layout_height="46dp"
+         android:layout_width="46dp"
+         android:background="@drawable/circle_button_bg"
+         android:clickable="true"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         android:layout_marginTop="16dp"
+         android:layout_marginStart="16dp"
+         android:focusable="true"
+         android:id="@+id/btnTestBack">
+
+        <ImageView
+             android:layout_height="18dp"
+             android:layout_width="18dp"
+             android:src="@drawable/ic_back_arrow"
+             android:layout_gravity="center" />
+
+    </FrameLayout>
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         android:layout_marginEnd="8dp"
+         android:ellipsize="end"
+         android:textSize="22sp"
+         android:textColor="@color/navy_blue"
+         app:layout_constraintEnd_toStartOf="@id/timerPill"
+         app:layout_constraintStart_toEndOf="@id/btnTestBack"
+         app:layout_constraintBottom_toBottomOf="@id/btnTestBack"
+         android:layout_marginStart="14dp"
+         app:layout_constraintTop_toTopOf="@id/btnTestBack"
+         android:maxLines="1"
+         android:id="@+id/tvTestTitle"
+         android:text="Set 1"
+         android:textStyle="bold" />
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:background="@drawable/bg_timer_pill"
+         android:gravity="center_vertical"
+         android:orientation="horizontal"
+         android:paddingStart="14dp"
+         android:paddingEnd="16dp"
+         android:paddingTop="9dp"
+         android:paddingBottom="9dp"
+         android:layout_marginEnd="20dp"
+         android:visibility="invisible"
+         app:layout_constraintEnd_toEndOf="parent"
+         app:layout_constraintTop_toTopOf="@id/btnTestBack"
+         app:layout_constraintBottom_toBottomOf="@id/btnTestBack"
+         android:id="@+id/timerPill">
+
+        <ImageView
+             android:layout_height="20dp"
+             android:layout_width="20dp"
+             android:src="@drawable/ic_timer"
+             app:tint="@color/satin_blue" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:layout_marginStart="8dp"
+             android:textSize="16sp"
+             android:textColor="@color/satin_blue"
+             android:id="@+id/tvTimer"
+             android:text="01:00"
+             android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <androidx.fragment.app.FragmentContainerView
+         android:layout_height="0dp"
+         android:layout_width="match_parent"
+         android:layout_marginTop="12dp"
+         app:layout_constraintBottom_toBottomOf="parent"
+         app:layout_constraintTop_toBottomOf="@id/btnTestBack"
+         android:id="@+id/fragmentContainer" />
+
+    <ProgressBar
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintBottom_toBottomOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:id="@+id/progressLoad" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

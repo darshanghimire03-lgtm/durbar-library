@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:paddingEnd="16dp"
+     android:background="?attr/selectableItemBackground"
+     android:gravity="center_vertical"
+     android:clickable="true"
+     android:longClickable="true"
+     android:orientation="horizontal"
+     android:paddingBottom="12dp"
+     android:paddingStart="16dp"
+     android:focusable="true"
+     android:paddingTop="12dp">
+
+    <de.hdodenhof.circleimageview.CircleImageView
+         android:layout_height="52dp"
+         android:layout_width="52dp"
+         android:scaleType="centerCrop"
+         android:src="@drawable/ic_default_profile"
+         android:id="@+id/chatPhoto" />
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         android:layout_marginEnd="12dp"
+         android:orientation="vertical"
+         android:layout_marginStart="12dp"
+         android:layout_weight="1">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:ellipsize="end"
+             android:textSize="16sp"
+             android:textColor="@color/navy_blue"
+             android:maxLines="1"
+             android:id="@+id/chatTitle"
+             android:textStyle="bold" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:ellipsize="end"
+             android:textSize="14sp"
+             android:layout_marginTop="2dp"
+             android:maxLines="1"
+             android:id="@+id/chatSubtitle" />
+
+    </LinearLayout>
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:gravity="end"
+         android:orientation="vertical">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="12sp"
+             android:id="@+id/chatTime" />
+
+        <LinearLayout
+             android:layout_height="20dp"
+             android:layout_width="wrap_content"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:layout_marginTop="6dp"
+             android:layout_gravity="end">
+
+            <ImageView
+                 android:layout_height="14dp"
+                 android:layout_width="14dp"
+                 android:visibility="gone"
+                 android:layout_marginEnd="6dp"
+                 android:src="@drawable/ic_cd_bell_off"
+                 android:importantForAccessibility="no"
+                 android:id="@+id/chatMute" />
+
+            <TextView
+                 android:layout_height="20dp"
+                 android:layout_width="wrap_content"
+                 android:visibility="gone"
+                 android:paddingEnd="6dp"
+                 android:background="@drawable/bg_chat_badge"
+                 android:gravity="center"
+                 android:textSize="11sp"
+                 android:textColor="@color/white"
+                 android:paddingStart="6dp"
+                 android:minWidth="20dp"
+                 android:id="@+id/chatBadge"
+                 android:textStyle="bold" />
+
+            <ImageView
+                 android:layout_height="16dp"
+                 android:layout_width="16dp"
+                 android:visibility="gone"
+                 android:importantForAccessibility="no"
+                 android:id="@+id/chatTick" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

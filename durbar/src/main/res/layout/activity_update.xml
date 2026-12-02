@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     xmlns:tools="http://schemas.android.com/tools"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="@color/white"
+     android:id="@+id/updateRoot">
+
+    <ImageView
+         android:layout_height="24dp"
+         android:layout_width="24dp"
+         android:layout_marginTop="20dp"
+         android:layout_marginStart="16dp"
+         android:src="@drawable/ic_back_arrow"
+         android:padding="2dp"
+         android:background="?attr/selectableItemBackgroundBorderless"
+         android:clickable="true"
+         android:focusable="true"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         android:id="@+id/ivUpdateBack" />
+
+    <ImageView
+         android:layout_height="24dp"
+         android:layout_width="24dp"
+         android:layout_marginTop="20dp"
+         android:layout_marginEnd="16dp"
+         android:src="@drawable/ic_add"
+         android:padding="2dp"
+         android:background="?attr/selectableItemBackgroundBorderless"
+         android:clickable="true"
+         android:focusable="true"
+         app:tint="@color/colorPrimary"
+         android:visibility="gone"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:id="@+id/ivUpdatePushUpdate" />
+
+    <ImageView
+         android:layout_height="110dp"
+         android:layout_width="110dp"
+         android:src="@mipmap/ic_launcher"
+         android:background="@drawable/bg_app_icon_frame"
+         android:padding="0dp"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintBottom_toTopOf="@id/tvUpdateAppName"
+         app:layout_constraintStart_toStartOf="parent"
+         app:layout_constraintEnd_toEndOf="parent"
+         app:layout_constraintVertical_chainStyle="packed"
+         android:layout_marginTop="64dp"
+         android:layout_marginBottom="18dp"
+         android:id="@+id/ivUpdateAppIcon" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:textSize="20sp"
+         android:textStyle="bold"
+         android:textColor="@color/navy_blue"
+         tools:text="Durbar"
+         app:layout_constraintTop_toBottomOf="@id/ivUpdateAppIcon"
+         app:layout_constraintStart_toStartOf="parent"
+         app:layout_constraintEnd_toEndOf="parent"
+         app:layout_constraintBottom_toTopOf="@id/tvUpdateCurrentVersion"
+         android:layout_marginBottom="6dp"
+         android:id="@+id/tvUpdateAppName" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:textSize="13sp"
+         android:textColor="@color/text_hint"
+         tools:text="Current version 1.0"
+         app:layout_constraintTop_toBottomOf="@id/tvUpdateAppName"
+         app:layout_constraintStart_toStartOf="parent"
+         app:layout_constraintEnd_toEndOf="parent"
+         app:layout_constraintBottom_toTopOf="@id/tvUpdateStatusBadge"
+         android:layout_marginBottom="16dp"
+         android:id="@+id/tvUpdateCurrentVersion" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:textSize="12.5sp"
+         android:textStyle="bold"
+         android:textColor="@color/colorPrimary"
+         android:background="@drawable/bg_date_header_pill_light"
+         android:paddingStart="14dp"
+         android:paddingEnd="14dp"
+         android:paddingTop="6dp"
+         android:paddingBottom="6dp"
+         tools:text="Update available"
+         android:visibility="gone"
+         app:layout_constraintTop_toBottomOf="@id/tvUpdateCurrentVersion"
+         app:layout_constraintStart_toStartOf="parent"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:layout_marginBottom="22dp"
+         android:id="@+id/tvUpdateStatusBadge" />
+
+    <androidx.core.widget.NestedScrollView
+         android:layout_height="0dp"
+         android:layout_width="0dp"
+         android:fillViewport="true"
+         android:overScrollMode="never"
+         app:layout_constraintTop_toBottomOf="@id/tvUpdateStatusBadge"
+         app:layout_constraintBottom_toTopOf="@id/bottomActionBar"
+         app:layout_constraintStart_toStartOf="parent"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:layout_marginStart="20dp"
+         android:layout_marginEnd="20dp"
+         android:layout_marginTop="4dp">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:orientation="vertical"
+             android:background="@drawable/bg_card_light"
+             android:padding="18dp"
+             android:id="@+id/cardWhatsNew">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:text="What's new"
+                 android:textSize="15sp"
+                 android:textStyle="bold"
+                 android:textColor="@color/navy_blue" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:textSize="14sp"
+                 android:textColor="@color/text_hint"
+                 android:layout_marginTop="10dp"
+                 android:lineSpacingExtra="4dp"
+                 tools:text="- Bug fixes and performance improvements"
+                 android:id="@+id/tvUpdateWhatsNew" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:orientation="vertical"
+         android:background="@color/white"
+         android:elevation="12dp"
+         android:paddingStart="20dp"
+         android:paddingEnd="20dp"
+         android:paddingTop="14dp"
+         android:paddingBottom="20dp"
+         app:layout_constraintBottom_toBottomOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:id="@+id/bottomActionBar">
+
+        <View
+             android:layout_height="1dp"
+             android:layout_width="match_parent"
+             android:background="@color/field_border"
+             android:layout_marginBottom="14dp" />
+
+        <ProgressBar
+             android:layout_height="30dp"
+             android:layout_width="30dp"
+             android:layout_gravity="center"
+             android:visibility="gone"
+             android:id="@+id/progressUpdateCheck" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:gravity="center"
+             android:textSize="15sp"
+             android:textStyle="bold"
+             android:textColor="@color/white"
+             android:background="@drawable/bg_button_primary"
+             android:paddingTop="14dp"
+             android:paddingBottom="14dp"
+             android:clickable="true"
+             android:focusable="true"
+             android:text="Check for update"
+             android:id="@+id/btnCheckForUpdate" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:gravity="center"
+             android:textSize="15sp"
+             android:textStyle="bold"
+             android:textColor="@color/white"
+             android:background="@drawable/bg_button_primary"
+             android:paddingTop="14dp"
+             android:paddingBottom="14dp"
+             android:clickable="true"
+             android:focusable="true"
+             android:text="Download update"
+             android:visibility="gone"
+             android:id="@+id/btnDownloadUpdate" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

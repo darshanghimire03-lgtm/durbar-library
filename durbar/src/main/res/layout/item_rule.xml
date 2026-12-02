@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:layout_marginTop="22dp">
+
+    <TextView
+         android:layout_height="42dp"
+         android:layout_width="42dp"
+         android:background="@drawable/bg_rule_number"
+         android:gravity="center"
+         android:textColor="@color/satin_blue"
+         android:textSize="19sp"
+         android:textStyle="bold"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         android:id="@+id/tvRuleNumber" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         android:layout_marginStart="16dp"
+         android:lineSpacingExtra="3dp"
+         android:paddingTop="2dp"
+         android:paddingBottom="2dp"
+         android:textColor="@color/navy_blue"
+         android:textSize="16sp"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintStart_toEndOf="@id/tvRuleNumber"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:id="@+id/tvRuleText" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

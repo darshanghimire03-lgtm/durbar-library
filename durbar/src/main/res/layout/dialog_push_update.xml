@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:maxHeight="560dp"
+     android:overScrollMode="never">
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:background="@drawable/dialog_rounded_bg"
+         android:padding="24dp"
+         android:orientation="vertical">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="18sp"
+             android:textColor="@color/navy_blue"
+             android:text="Push Update"
+             android:textStyle="bold" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:textSize="13sp"
+             android:textColor="@color/text_hint"
+             android:layout_marginTop="4dp"
+             android:text="Publish a new version notice to all users" />
+
+        <EditText
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:background="@drawable/edittext_bg"
+             android:hint="Version code (e.g. 12)"
+             android:padding="12dp"
+             android:textSize="14sp"
+             android:layout_marginTop="20dp"
+             android:maxLines="1"
+             android:inputType="number"
+             android:id="@+id/etPushUpdateVersionCode" />
+
+        <EditText
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:background="@drawable/edittext_bg"
+             android:hint="Version name (e.g. 1.2.0)"
+             android:padding="12dp"
+             android:textSize="14sp"
+             android:layout_marginTop="14dp"
+             android:maxLines="1"
+             android:inputType="text"
+             android:id="@+id/etPushUpdateVersionName" />
+
+        <EditText
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:background="@drawable/edittext_bg"
+             android:hint="APK download URL"
+             android:padding="12dp"
+             android:textSize="14sp"
+             android:layout_marginTop="14dp"
+             android:maxLines="1"
+             android:inputType="textUri"
+             android:id="@+id/etPushUpdateDownloadUrl" />
+
+        <EditText
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:background="@drawable/edittext_bg"
+             android:hint="What's new (release notes)"
+             android:padding="12dp"
+             android:textSize="14sp"
+             android:layout_marginTop="14dp"
+             android:minLines="3"
+             android:maxLines="6"
+             android:gravity="top|start"
+             android:inputType="textMultiLine"
+             android:id="@+id/etPushUpdateWhatsNew" />
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:gravity="end"
+             android:orientation="horizontal"
+             android:layout_marginTop="22dp">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:background="?attr/selectableItemBackgroundBorderless"
+                 android:clickable="true"
+                 android:padding="10dp"
+                 android:textColor="@color/text_hint"
+                 android:focusable="true"
+                 android:text="Cancel"
+                 android:textStyle="bold"
+                 android:id="@+id/btnPushUpdateCancel" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:background="?attr/selectableItemBackgroundBorderless"
+                 android:clickable="true"
+                 android:padding="10dp"
+                 android:textColor="@color/colorPrimary"
+                 android:layout_marginStart="8dp"
+                 android:focusable="true"
+                 android:text="Push Update"
+                 android:textStyle="bold"
+                 android:id="@+id/btnPushUpdateConfirm" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

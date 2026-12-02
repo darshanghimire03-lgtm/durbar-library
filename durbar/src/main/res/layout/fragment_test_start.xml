@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="@color/white"
+     android:orientation="vertical"
+     android:paddingStart="22dp"
+     android:paddingEnd="22dp"
+     android:paddingTop="12dp"
+     android:paddingBottom="24dp">
+
+    <ScrollView
+         android:layout_height="0dp"
+         android:layout_width="match_parent"
+         android:layout_weight="1"
+         android:overScrollMode="never"
+         android:scrollbars="none">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:orientation="vertical">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:background="@drawable/bg_timer_pill"
+                 android:gravity="center_vertical"
+                 android:orientation="horizontal"
+                 android:paddingStart="14dp"
+                 android:paddingEnd="18dp"
+                 android:paddingTop="8dp"
+                 android:paddingBottom="8dp">
+
+                <ImageView
+                     android:layout_height="18dp"
+                     android:layout_width="18dp"
+                     android:src="@drawable/ic_subject_book"
+                     app:tint="@color/satin_blue" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:layout_marginStart="10dp"
+                     android:text="Rules"
+                     android:textColor="@color/satin_blue"
+                     android:textSize="15sp"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:layout_marginTop="14dp"
+                 android:text="Rules"
+                 android:textColor="@color/satin_blue"
+                 android:textSize="40sp"
+                 android:textStyle="bold" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:layout_marginTop="4dp"
+                 android:textColor="#8A94AD"
+                 android:textSize="16sp"
+                 android:id="@+id/tvStartSubject" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:orientation="vertical"
+                 android:paddingBottom="8dp"
+                 android:id="@+id/llRules" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <LinearLayout
+         android:layout_height="60dp"
+         android:layout_width="match_parent"
+         android:layout_marginTop="16dp"
+         android:background="@drawable/bg_test_next"
+         android:clickable="true"
+         android:focusable="true"
+         android:elevation="6dp"
+         android:foreground="?attr/selectableItemBackground"
+         android:gravity="center"
+         android:orientation="horizontal"
+         android:id="@+id/btnStartTest">
+
+        <ImageView
+             android:layout_height="26dp"
+             android:layout_width="26dp"
+             android:src="@drawable/ic_play_filled"
+             app:tint="@color/white" />
+
+        <View
+             android:layout_height="28dp"
+             android:layout_width="1dp"
+             android:layout_marginStart="16dp"
+             android:layout_marginEnd="16dp"
+             android:background="#59FFFFFF" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:text="Start Test"
+             android:textColor="@color/white"
+             android:textSize="18sp"
+             android:textStyle="bold" />
+
+    </LinearLayout>
+
+</LinearLayout>

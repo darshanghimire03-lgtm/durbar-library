@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="@color/white"
+     android:id="@+id/profileRoot">
+
+    <androidx.core.widget.NestedScrollView
+         android:layout_height="match_parent"
+         android:layout_width="match_parent"
+         android:background="@color/white"
+         android:paddingBottom="24dp"
+         android:clipToPadding="false"
+         android:id="@+id/profileScroll"
+         android:overScrollMode="never">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:orientation="vertical">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent">
+
+                <FrameLayout
+                     android:layout_height="0dp"
+                     android:layout_width="0dp"
+                     android:background="@color/icon_bg_light"
+                     app:layout_constraintTop_toTopOf="parent"
+                     app:layout_constraintDimensionRatio="1:1"
+                     app:layout_constraintStart_toStartOf="parent"
+                     app:layout_constraintEnd_toEndOf="parent"
+                     android:id="@+id/bannerFrame">
+
+                    <ImageView
+                         android:layout_height="match_parent"
+                         android:layout_width="match_parent"
+                         android:contentDescription="Profile banner"
+                         android:scaleType="centerCrop"
+                         android:id="@+id/ivBanner" />
+
+                    <View
+                         android:layout_height="96dp"
+                         android:layout_width="match_parent"
+                         android:background="@drawable/bg_profile_banner_scrim"
+                         android:layout_gravity="top" />
+
+                    <com.google.android.material.appbar.MaterialToolbar
+                         android:layout_height="?attr/actionBarSize"
+                         android:layout_width="match_parent"
+                         android:background="@android:color/transparent"
+                         app:navigationIconTint="@color/white"
+                         android:elevation="0dp"
+                         app:contentInsetStartWithNavigation="0dp"
+                         app:navigationIcon="@drawable/ic_back_arrow"
+                         android:id="@+id/toolbar"
+                         android:layout_gravity="top">
+
+                    </com.google.android.material.appbar.MaterialToolbar>
+
+                </FrameLayout>
+
+                <View
+                     android:layout_height="28dp"
+                     android:layout_width="0dp"
+                     android:background="@drawable/bg_profile_sheet"
+                     app:layout_constraintStart_toStartOf="parent"
+                     app:layout_constraintEnd_toEndOf="parent"
+                     app:layout_constraintBottom_toBottomOf="@id/bannerFrame" />
+
+                <Space
+                     android:layout_height="1dp"
+                     android:layout_width="1dp"
+                     app:layout_constraintStart_toStartOf="parent"
+                     app:layout_constraintTop_toBottomOf="@id/bannerFrame"
+                     android:id="@+id/bannerBottomAnchor" />
+
+                <Space
+                     android:layout_height="64dp"
+                     android:layout_width="1dp"
+                     app:layout_constraintStart_toStartOf="parent"
+                     app:layout_constraintBottom_toBottomOf="parent"
+                     app:layout_constraintTop_toBottomOf="@id/bannerFrame" />
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                     android:layout_height="120dp"
+                     android:layout_width="120dp"
+                     android:src="@drawable/ic_default_profile"
+                     app:civ_circle_background_color="@color/white"
+                     app:layout_constraintTop_toTopOf="@id/bannerBottomAnchor"
+                     app:layout_constraintStart_toStartOf="parent"
+                     app:civ_border_width="4dp"
+                     app:civ_border_color="@color/white"
+                     app:layout_constraintBottom_toBottomOf="@id/bannerBottomAnchor"
+                     android:layout_marginStart="20dp"
+                     android:id="@+id/ivProfileImage" />
+
+                <TextView
+                     android:layout_height="36dp"
+                     android:layout_width="wrap_content"
+                     android:visibility="gone"
+                     android:layout_marginEnd="20dp"
+                     android:drawablePadding="8dp"
+                     android:clickable="true"
+                     android:textSize="13sp"
+                     android:textColor="@color/white"
+                     android:paddingStart="16dp"
+                     android:layout_marginTop="14dp"
+                     android:drawableTint="@color/white"
+                     app:layout_constraintTop_toBottomOf="@id/bannerFrame"
+                     android:focusable="true"
+                     android:paddingEnd="18dp"
+                     android:background="@drawable/bg_profile_message_btn"
+                     android:gravity="center_vertical"
+                     android:drawableStart="@drawable/ic_comment_outline"
+                     app:layout_constraintEnd_toEndOf="parent"
+                     android:id="@+id/btnMessage"
+                     android:text="Message"
+                     android:textStyle="bold" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:paddingEnd="20dp"
+                 android:orientation="vertical"
+                 android:paddingStart="20dp"
+                 android:paddingTop="4dp">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:ellipsize="end"
+                     android:textSize="22sp"
+                     android:textColor="@color/navy_blue"
+                     android:maxLines="1"
+                     android:id="@+id/tvProfileName"
+                     android:text="Student"
+                     android:textStyle="bold" />
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:gravity="center_vertical"
+                     android:orientation="horizontal"
+                     android:layout_marginTop="2dp">
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="wrap_content"
+                         android:textSize="13sp"
+                         android:textColor="@color/satin_blue"
+                         android:id="@+id/tvProfileRole"
+                         android:text="Student" />
+
+                    <ImageView
+                         android:layout_height="13dp"
+                         android:layout_width="13dp"
+                         android:visibility="gone"
+                         android:scaleType="centerCrop"
+                         android:layout_marginStart="4dp"
+                         android:id="@+id/ivRoleBadge" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:visibility="gone"
+                 android:paddingEnd="20dp"
+                 android:paddingBottom="4dp"
+                 android:textSize="14sp"
+                 android:textColor="@color/navy_blue"
+                 android:paddingStart="20dp"
+                 android:layout_marginTop="12dp"
+                 android:lineSpacingExtra="3dp"
+                 android:id="@+id/tvProfileBio"
+                 android:paddingTop="4dp" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:paddingEnd="20dp"
+                 android:paddingBottom="8dp"
+                 android:textSize="16sp"
+                 android:textColor="@color/navy_blue"
+                 android:paddingStart="20dp"
+                 android:layout_marginTop="20dp"
+                 android:text="Posts"
+                 android:textStyle="bold" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:nestedScrollingEnabled="false"
+                 android:id="@+id/rvUserPosts"
+                 android:overScrollMode="never" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:visibility="gone"
+                 android:gravity="center"
+                 android:padding="32dp"
+                 android:textSize="14sp"
+                 android:textColor="@color/text_hint"
+                 android:id="@+id/tvUserEmpty"
+                 android:text="No posts yet" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <View
+         android:layout_height="24dp"
+         android:layout_width="match_parent"
+         android:visibility="invisible"
+         android:background="@color/white"
+         android:alpha="0"
+         android:id="@+id/statusScrim"
+         android:layout_gravity="top" />
+
+</FrameLayout>

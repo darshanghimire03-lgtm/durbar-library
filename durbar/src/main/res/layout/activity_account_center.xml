@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="@color/ac_bg">
+
+    <FrameLayout
+         android:layout_height="46dp"
+         android:layout_width="46dp"
+         android:background="@drawable/bg_ac_card"
+         android:elevation="2dp"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         android:layout_marginTop="16dp"
+         android:layout_marginStart="20dp"
+         android:id="@+id/btnBack">
+
+        <ImageView
+             android:layout_height="18dp"
+             android:layout_width="18dp"
+             android:src="@drawable/ic_back_arrow"
+             android:layout_gravity="center" />
+
+    </FrameLayout>
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         app:layout_constraintTop_toTopOf="@id/btnBack"
+         android:textSize="20sp"
+         android:textColor="@color/navy_blue"
+         app:layout_constraintStart_toEndOf="@id/btnBack"
+         app:layout_constraintBottom_toBottomOf="@id/btnBack"
+         android:layout_marginStart="14dp"
+         android:textStyle="bold"
+         android:text="Account Center" />
+
+    <ScrollView
+         android:layout_height="0dp"
+         android:layout_width="match_parent"
+         android:paddingBottom="30dp"
+         android:clipToPadding="false"
+         android:overScrollMode="never"
+         app:layout_constraintBottom_toBottomOf="parent"
+         android:layout_marginTop="16dp"
+         app:layout_constraintTop_toBottomOf="@id/btnBack">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:paddingEnd="20dp"
+             android:paddingStart="20dp"
+             android:paddingTop="4dp"
+             android:paddingBottom="8dp"
+             android:clipChildren="false"
+             android:clipToPadding="false"
+             android:orientation="vertical">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:gravity="center_horizontal"
+                 android:background="@drawable/bg_ac_hero"
+                 android:elevation="4dp"
+                 android:padding="24dp"
+                 android:orientation="vertical">
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                     android:layout_height="88dp"
+                     android:layout_width="88dp"
+                     android:src="@drawable/ic_default_profile"
+                     android:id="@+id/ivAccountProfileIcon" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="20sp"
+                     android:textColor="@color/white"
+                     android:layout_marginTop="14dp"
+                     android:textStyle="bold"
+                     android:id="@+id/tvAccountFullName"
+                     android:text="User" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="13sp"
+                     android:textColor="@color/white"
+                     android:alpha="0.8"
+                     android:layout_marginTop="4dp"
+                     android:id="@+id/tvAccountEmail"
+                     android:text="" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:background="@drawable/bg_ac_chip_glass"
+                     android:paddingStart="16dp"
+                     android:paddingEnd="16dp"
+                     android:paddingTop="6dp"
+                     android:paddingBottom="6dp"
+                     android:textSize="12sp"
+                     android:textColor="@color/white"
+                     android:layout_marginTop="14dp"
+                     android:textStyle="bold"
+                     android:id="@+id/tvAccountRole"
+                     android:text="Student" />
+
+            </LinearLayout>
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:textSize="14sp"
+                 android:textColor="@color/ac_text_secondary"
+                 android:layout_marginTop="26dp"
+                 android:layout_marginStart="4dp"
+                 android:textStyle="bold"
+                 android:text="Profile" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:background="@drawable/bg_ac_card"
+                 android:elevation="2dp"
+                 android:padding="8dp"
+                 android:orientation="vertical"
+                 android:layout_marginTop="10dp">
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:gravity="center_vertical"
+                     android:background="?attr/selectableItemBackground"
+                     android:clickable="true"
+                     android:focusable="true"
+                     android:padding="10dp"
+                     android:orientation="horizontal"
+                     android:id="@+id/rowChangeName">
+
+                    <FrameLayout
+                         android:layout_height="44dp"
+                         android:layout_width="44dp"
+                         android:background="@drawable/bg_ac_tile"
+                         android:backgroundTint="@color/ac_blue_soft">
+
+                        <ImageView
+                             android:layout_height="20dp"
+                             android:layout_width="20dp"
+                             android:src="@drawable/ic_person"
+                             app:tint="@color/satin_blue"
+                             android:layout_gravity="center" />
+
+                    </FrameLayout>
+
+                    <LinearLayout
+                         android:layout_height="wrap_content"
+                         android:layout_width="0dp"
+                         android:layout_weight="1"
+                         android:layout_marginStart="14dp"
+                         android:orientation="vertical">
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="wrap_content"
+                             android:textSize="15sp"
+                             android:textColor="@color/navy_blue"
+                             android:textStyle="bold"
+                             android:text="Name" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="wrap_content"
+                             android:textSize="13sp"
+                             android:textColor="@color/ac_text_secondary"
+                             android:layout_marginTop="2dp"
+                             android:id="@+id/tvAccountNameRow"
+                             android:text="User" />
+
+                    </LinearLayout>
+
+                    <ImageView
+                         android:layout_height="18dp"
+                         android:layout_width="18dp"
+                         android:src="@drawable/ic_chevron_right"
+                         app:tint="@color/text_hint" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:gravity="center_vertical"
+                     android:background="?attr/selectableItemBackground"
+                     android:clickable="true"
+                     android:focusable="true"
+                     android:padding="10dp"
+                     android:orientation="horizontal"
+                     android:id="@+id/rowChangePhone">
+
+                    <FrameLayout
+                         android:layout_height="44dp"
+                         android:layout_width="44dp"
+                         android:background="@drawable/bg_ac_tile"
+                         android:backgroundTint="@color/ac_green_soft">
+
+                        <ImageView
+                             android:layout_height="20dp"
+                             android:layout_width="20dp"
+                             android:src="@drawable/ic_phone"
+                             app:tint="@color/ac_green"
+                             android:layout_gravity="center" />
+
+                    </FrameLayout>
+
+                    <LinearLayout
+                         android:layout_height="wrap_content"
+                         android:layout_width="0dp"
+                         android:layout_weight="1"
+                         android:layout_marginStart="14dp"
+                         android:orientation="vertical">
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="wrap_content"
+                             android:textSize="15sp"
+                             android:textColor="@color/navy_blue"
+                             android:textStyle="bold"
+                             android:text="Phone Number" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="wrap_content"
+                             android:textSize="13sp"
+                             android:textColor="@color/ac_text_secondary"
+                             android:layout_marginTop="2dp"
+                             android:id="@+id/tvAccountPhoneRow"
+                             android:text="Not added" />
+
+                    </LinearLayout>
+
+                    <ImageView
+                         android:layout_height="18dp"
+                         android:layout_width="18dp"
+                         android:src="@drawable/ic_chevron_right"
+                         app:tint="@color/text_hint" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:gravity="center_vertical"
+                     android:background="?attr/selectableItemBackground"
+                     android:clickable="true"
+                     android:focusable="true"
+                     android:padding="10dp"
+                     android:orientation="horizontal"
+                     android:id="@+id/rowChangeBio">
+
+                    <FrameLayout
+                         android:layout_height="44dp"
+                         android:layout_width="44dp"
+                         android:background="@drawable/bg_ac_tile"
+                         android:backgroundTint="@color/ac_blue_soft">
+
+                        <ImageView
+                             android:layout_height="20dp"
+                             android:layout_width="20dp"
+                             android:src="@drawable/ic_info"
+                             app:tint="@color/satin_blue"
+                             android:layout_gravity="center" />
+
+                    </FrameLayout>
+
+                    <LinearLayout
+                         android:layout_height="wrap_content"
+                         android:layout_width="0dp"
+                         android:layout_weight="1"
+                         android:layout_marginStart="14dp"
+                         android:orientation="vertical">
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="wrap_content"
+                             android:textSize="15sp"
+                             android:textColor="@color/navy_blue"
+                             android:textStyle="bold"
+                             android:text="Bio" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="wrap_content"
+                             android:textSize="13sp"
+                             android:textColor="@color/ac_text_secondary"
+                             android:layout_marginTop="2dp"
+                             android:ellipsize="end"
+                             android:maxLines="2"
+                             android:id="@+id/tvAccountBioRow"
+                             android:text="Add a short bio" />
+
+                    </LinearLayout>
+
+                    <ImageView
+                         android:layout_height="18dp"
+                         android:layout_width="18dp"
+                         android:src="@drawable/ic_chevron_right"
+                         app:tint="@color/text_hint" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:textSize="14sp"
+                 android:textColor="@color/ac_text_secondary"
+                 android:layout_marginTop="26dp"
+                 android:layout_marginStart="4dp"
+                 android:textStyle="bold"
+                 android:text="Security" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:background="@drawable/bg_ac_card"
+                 android:elevation="2dp"
+                 android:padding="8dp"
+                 android:orientation="vertical"
+                 android:layout_marginTop="10dp">
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:gravity="center_vertical"
+                     android:padding="10dp"
+                     android:orientation="horizontal">
+
+                    <FrameLayout
+                         android:layout_height="44dp"
+                         android:layout_width="44dp"
+                         android:background="@drawable/bg_ac_tile"
+                         android:backgroundTint="@color/ac_violet_soft">
+
+                        <ImageView
+                             android:layout_height="20dp"
+                             android:layout_width="20dp"
+                             android:src="@drawable/ic_email"
+                             app:tint="@color/ac_violet"
+                             android:layout_gravity="center" />
+
+                    </FrameLayout>
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="0dp"
+                         android:layout_weight="1"
+                         android:layout_marginStart="14dp"
+                         android:textSize="15sp"
+                         android:textColor="@color/navy_blue"
+                         android:textStyle="bold"
+                         android:text="Email and Password" />
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="wrap_content"
+                         android:background="@drawable/bg_ac_chip"
+                         android:backgroundTint="@color/ac_text_secondary"
+                         android:paddingStart="12dp"
+                         android:paddingEnd="12dp"
+                         android:paddingTop="4dp"
+                         android:paddingBottom="4dp"
+                         android:textSize="11sp"
+                         android:textColor="@color/white"
+                         android:textStyle="bold"
+                         android:id="@+id/tvEmailMethodStatus"
+                         android:text="Not linked" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:gravity="center_vertical"
+                     android:padding="10dp"
+                     android:orientation="horizontal">
+
+                    <FrameLayout
+                         android:layout_height="44dp"
+                         android:layout_width="44dp"
+                         android:background="@drawable/bg_ac_tile"
+                         android:backgroundTint="@color/ac_input">
+
+                        <ImageView
+                             android:layout_height="20dp"
+                             android:layout_width="20dp"
+                             android:src="@drawable/ic_google_logo"
+                             android:layout_gravity="center" />
+
+                    </FrameLayout>
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="0dp"
+                         android:layout_weight="1"
+                         android:layout_marginStart="14dp"
+                         android:textSize="15sp"
+                         android:textColor="@color/navy_blue"
+                         android:textStyle="bold"
+                         android:text="Google" />
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="wrap_content"
+                         android:background="@drawable/bg_ac_chip"
+                         android:backgroundTint="@color/ac_text_secondary"
+                         android:paddingStart="12dp"
+                         android:paddingEnd="12dp"
+                         android:paddingTop="4dp"
+                         android:paddingBottom="4dp"
+                         android:textSize="11sp"
+                         android:textColor="@color/white"
+                         android:textStyle="bold"
+                         android:id="@+id/tvGoogleMethodStatus"
+                         android:text="Not linked" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:gravity="center_vertical"
+                     android:background="?attr/selectableItemBackground"
+                     android:clickable="true"
+                     android:focusable="true"
+                     android:padding="10dp"
+                     android:orientation="horizontal"
+                     android:id="@+id/rowCreatePassword">
+
+                    <FrameLayout
+                         android:layout_height="44dp"
+                         android:layout_width="44dp"
+                         android:background="@drawable/bg_ac_tile"
+                         android:backgroundTint="@color/ac_orange_soft">
+
+                        <ImageView
+                             android:layout_height="20dp"
+                             android:layout_width="20dp"
+                             android:src="@drawable/ic_lock"
+                             app:tint="@color/ac_orange"
+                             android:layout_gravity="center" />
+
+                    </FrameLayout>
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="0dp"
+                         android:layout_weight="1"
+                         android:layout_marginStart="14dp"
+                         android:textSize="15sp"
+                         android:textColor="@color/navy_blue"
+                         android:textStyle="bold"
+                         android:id="@+id/tvCreatePasswordLabel"
+                         android:text="Create New Password" />
+
+                    <ImageView
+                         android:layout_height="18dp"
+                         android:layout_width="18dp"
+                         android:src="@drawable/ic_chevron_right"
+                         app:tint="@color/text_hint" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:gravity="center_vertical"
+                     android:background="?attr/selectableItemBackground"
+                     android:clickable="true"
+                     android:focusable="true"
+                     android:padding="10dp"
+                     android:orientation="horizontal"
+                     android:id="@+id/rowDeleteAccount">
+
+                    <FrameLayout
+                         android:layout_height="44dp"
+                         android:layout_width="44dp"
+                         android:background="@drawable/bg_ac_tile"
+                         android:backgroundTint="@color/ac_red_soft">
+
+                        <ImageView
+                             android:layout_height="20dp"
+                             android:layout_width="20dp"
+                             android:src="@drawable/ic_delete"
+                             app:tint="@color/brand_red"
+                             android:layout_gravity="center" />
+
+                    </FrameLayout>
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="0dp"
+                         android:layout_weight="1"
+                         android:layout_marginStart="14dp"
+                         android:textSize="15sp"
+                         android:textColor="@color/brand_red"
+                         android:textStyle="bold"
+                         android:text="Delete Account" />
+
+                    <ImageView
+                         android:layout_height="18dp"
+                         android:layout_width="18dp"
+                         android:src="@drawable/ic_chevron_right"
+                         app:tint="@color/brand_red" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

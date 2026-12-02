@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:paddingEnd="16dp"
+     android:orientation="vertical"
+     android:paddingBottom="20dp"
+     android:paddingStart="16dp"
+     android:paddingTop="12dp">
+
+    <View
+         android:layout_height="4dp"
+         android:layout_width="40dp"
+         android:layout_marginBottom="12dp"
+         android:background="@drawable/bg_drag_handle"
+         android:layout_gravity="center_horizontal" />
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:orientation="vertical"
+         android:id="@+id/groupShareUsers">
+
+        <LinearLayout
+             android:layout_height="44dp"
+             android:layout_width="match_parent"
+             android:gravity="center_vertical"
+             android:orientation="horizontal">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:textSize="12sp"
+                 android:textColor="@color/satin_blue"
+                 android:layout_marginStart="4dp"
+                 android:letterSpacing="0.08"
+                 android:layout_weight="1"
+                 android:text="Send to"
+                 android:textStyle="bold" />
+
+            <ImageView
+                 android:layout_height="40dp"
+                 android:layout_width="40dp"
+                 android:src="@drawable/ic_search"
+                 android:background="?attr/selectableItemBackgroundBorderless"
+                 android:clickable="true"
+                 android:padding="9dp"
+                 app:tint="@color/satin_blue"
+                 android:focusable="true"
+                 android:id="@+id/ivShareSearch" />
+
+        </LinearLayout>
+
+        <EditText
+             android:layout_height="44dp"
+             android:layout_width="match_parent"
+             android:visibility="gone"
+             android:imeOptions="actionSearch"
+             android:textSize="14sp"
+             android:textColor="@color/navy_blue"
+             android:paddingStart="16dp"
+             android:layout_marginBottom="8dp"
+             android:paddingEnd="16dp"
+             android:background="@drawable/bg_search_bar"
+             android:hint="Search people"
+             android:textColorHint="@color/text_hint"
+             android:maxLines="1"
+             android:inputType="text"
+             android:id="@+id/etShareSearch" />
+
+        <androidx.recyclerview.widget.RecyclerView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:clipToPadding="false"
+             android:id="@+id/rvShareUsers"
+             android:overScrollMode="never" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:visibility="gone"
+             android:gravity="center"
+             android:padding="12dp"
+             android:textSize="13sp"
+             android:textColor="@color/text_hint"
+             android:id="@+id/tvShareEmpty"
+             android:text="No people found" />
+
+        <com.google.android.material.button.MaterialButton
+             android:layout_height="52dp"
+             android:layout_width="match_parent"
+             android:visibility="gone"
+             app:backgroundTint="@color/satin_blue"
+             android:textSize="15sp"
+             app:cornerRadius="14dp"
+             android:textAllCaps="false"
+             android:textColor="@color/white"
+             android:layout_marginTop="8dp"
+             android:id="@+id/btnShareSend"
+             android:text="Send" />
+
+    </LinearLayout>
+
+    <com.google.android.material.card.MaterialCardView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         app:cardElevation="0dp"
+         app:strokeWidth="0dp"
+         app:cardBackgroundColor="@color/white"
+         android:layout_marginTop="16dp"
+         app:cardCornerRadius="16dp">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:weightSum="4"
+             android:orientation="horizontal"
+             android:paddingBottom="14dp"
+             android:paddingTop="14dp">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:background="?attr/selectableItemBackground"
+                 android:gravity="center_horizontal"
+                 android:clickable="true"
+                 android:orientation="vertical"
+                 android:layout_weight="1"
+                 android:focusable="true"
+                 android:id="@+id/actionShareCopyLink">
+
+                <FrameLayout
+                     android:layout_height="52dp"
+                     android:layout_width="52dp"
+                     android:background="@drawable/bg_sheet_icon_tile">
+
+                    <ImageView
+                         android:layout_height="24dp"
+                         android:layout_width="24dp"
+                         android:src="@drawable/ic_copy_link"
+                         app:tint="@color/satin_blue"
+                         android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="12sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginTop="6dp"
+                     android:text="Copy link"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:background="?attr/selectableItemBackground"
+                 android:gravity="center_horizontal"
+                 android:clickable="true"
+                 android:orientation="vertical"
+                 android:layout_weight="1"
+                 android:focusable="true"
+                 android:id="@+id/actionShareAddToPost">
+
+                <FrameLayout
+                     android:layout_height="52dp"
+                     android:layout_width="52dp"
+                     android:background="@drawable/bg_sheet_icon_tile">
+
+                    <ImageView
+                         android:layout_height="24dp"
+                         android:layout_width="24dp"
+                         android:src="@drawable/ic_add"
+                         app:tint="@color/satin_blue"
+                         android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="12sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginTop="6dp"
+                     android:text="Add to post"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:background="?attr/selectableItemBackground"
+                 android:gravity="center_horizontal"
+                 android:clickable="true"
+                 android:orientation="vertical"
+                 android:layout_weight="1"
+                 android:focusable="true"
+                 android:id="@+id/actionShareForward">
+
+                <FrameLayout
+                     android:layout_height="52dp"
+                     android:layout_width="52dp"
+                     android:background="@drawable/bg_sheet_icon_tile">
+
+                    <ImageView
+                         android:layout_height="24dp"
+                         android:layout_width="24dp"
+                         android:src="@drawable/ic_chat_forward"
+                         app:tint="@color/satin_blue"
+                         android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="12sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginTop="6dp"
+                     android:text="Forward"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:background="?attr/selectableItemBackground"
+                 android:gravity="center_horizontal"
+                 android:clickable="true"
+                 android:orientation="vertical"
+                 android:layout_weight="1"
+                 android:focusable="true"
+                 android:id="@+id/actionShareMore">
+
+                <FrameLayout
+                     android:layout_height="52dp"
+                     android:layout_width="52dp"
+                     android:background="@drawable/bg_sheet_icon_tile">
+
+                    <ImageView
+                         android:layout_height="24dp"
+                         android:layout_width="24dp"
+                         android:src="@drawable/ic_share"
+                         app:tint="@color/satin_blue"
+                         android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="12sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginTop="6dp"
+                     android:text="More"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

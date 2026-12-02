@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="@color/white"
+     android:orientation="vertical">
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:paddingEnd="20dp"
+         android:gravity="center_vertical"
+         android:orientation="horizontal"
+         android:paddingBottom="12dp"
+         android:paddingStart="12dp"
+         android:paddingTop="16dp">
+
+        <ImageView
+             android:layout_height="40dp"
+             android:layout_width="40dp"
+             android:src="@drawable/ic_back_arrow"
+             android:background="@drawable/icon_bg_circle"
+             android:clickable="true"
+             android:padding="10dp"
+             android:focusable="true"
+             android:contentDescription="Back"
+             android:id="@+id/btnSeeAllBack" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:textSize="20sp"
+             android:textColor="@color/navy_blue"
+             android:layout_marginStart="8dp"
+             android:layout_weight="1"
+             android:text="All events"
+             android:textStyle="bold" />
+
+        <TextView
+             android:id="@+id/tvAllEventsCount"
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="13sp"
+             android:textColor="#8A93A8"
+             android:visibility="gone" />
+
+    </LinearLayout>
+
+    <FrameLayout
+         android:layout_height="0dp"
+         android:layout_width="match_parent"
+         android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+             android:layout_height="match_parent"
+             android:layout_width="match_parent"
+             android:clipToPadding="false"
+             android:paddingStart="16dp"
+             android:paddingEnd="16dp"
+             android:paddingTop="8dp"
+             android:paddingBottom="24dp"
+             android:overScrollMode="never"
+             android:id="@+id/rvAllEvents" />
+
+        <TextView
+             android:id="@+id/tvAllEventsEmpty"
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:layout_gravity="center"
+             android:visibility="gone"
+             android:gravity="center"
+             android:padding="24dp"
+             android:textSize="14sp"
+             android:textColor="#8A93A8"
+             android:text="No events yet" />
+
+        <ProgressBar
+             android:id="@+id/progressAllEvents"
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:layout_gravity="center"
+             android:visibility="gone" />
+
+    </FrameLayout>
+
+</LinearLayout>

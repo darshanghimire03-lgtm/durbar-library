@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+  <uses-permission android:name="android.permission.INTERNET" />
+
+  <uses-permission
+    android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+    android:maxSdkVersion="28" />
+  <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+  <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+  <uses-permission
+    android:name="android.permission.READ_EXTERNAL_STORAGE"
+    android:maxSdkVersion="32" />
+
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+  <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <application>
+
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="channel_new_posts" />
+
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Durbar.Splash">
+
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:scheme="https"
+                    android:host="durbar-plus2.vercel.app"
+                    android:pathPrefix="/user/" />
+            </intent-filter>
+
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:scheme="https"
+                    android:host="durbar-plus2.vercel.app"
+                    android:pathPrefix="/img/" />
+            </intent-filter>
+
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:scheme="https"
+                    android:host="durbar-plus2.vercel.app"
+                    android:pathPrefix="/pdf/" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".feature.onboarding.WelcomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.main.MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.onboarding.AccountSetupActivity"
+            android:exported="true">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:scheme="https"
+                    android:host="durbar-plus2.vercel.app"
+                    android:pathPrefix="/signup/" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".feature.profile.UserProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.profile.ProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.settings.SettingsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.settings.UsersActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.post.PostActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity-alias
+            android:name=".feature.share.SharePostAlias"
+            android:targetActivity=".feature.post.PostActivity"
+            android:exported="true"
+            android:enabled="true"
+            android:label="@string/share_post_label"
+            android:icon="@drawable/ic_share_target_post">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".feature.share.ShareMessagesAlias"
+            android:targetActivity=".feature.chat.ui.ForwardActivity"
+            android:exported="true"
+            android:enabled="true"
+            android:label="@string/share_messages_label"
+            android:icon="@drawable/ic_share_target_messages">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+                <data android:mimeType="image/*" />
+                <data android:mimeType="video/*" />
+                <data android:mimeType="application/pdf" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+                <data android:mimeType="video/*" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity
+            android:name=".feature.post.CommentActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:scheme="https"
+                    android:host="durbar-plus2.vercel.app"
+                    android:pathPrefix="/post/" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".feature.subjects.UnitActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.subjects.NotesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.subjects.NotesDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.subjects.AddNotesActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".feature.calendar.SeeAllActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.account.AccountCenterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.update.UpdateActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.mock.MockSetsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.mock.MockActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".feature.mock.TestActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.viewer.PhotoActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Durbar" />
+
+        <activity
+            android:name=".feature.viewer.PdfActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Durbar" />
+
+        <activity
+            android:name=".feature.chat.ui.ChatActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+       <activity
+           android:name=".feature.chat.ui.SeenActivity"
+           android:exported="false" />
+       
+        <activity
+           android:name=".feature.chat.ui.DetailActivity"
+           android:exported="false" />
+
+        <activity
+            android:name=".feature.chat.ui.CreateGroupActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".feature.chat.ui.MembersActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".feature.chat.ui.ForwardActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <receiver
+            android:name=".notifications.ChatReplyReceiver"
+            android:exported="false" />
+
+        <service
+            android:name=".notifications.DurbarMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name=".feature.update.ApkDownloadService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_provider_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

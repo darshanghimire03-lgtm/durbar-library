@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     xmlns:tools="http://schemas.android.com/tools"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:background="@drawable/dialog_rounded_bg"
+     android:padding="24dp">
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         android:textSize="18sp"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:textColor="@color/navy_blue"
+         tools:text="Computer Science Management"
+         android:id="@+id/tvDialogTitle"
+         android:textStyle="bold" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         app:layout_constraintStart_toStartOf="parent"
+         android:textSize="13sp"
+         android:textAllCaps="true"
+         android:textColor="@color/text_hint"
+         android:layout_marginTop="18dp"
+         android:letterSpacing="0.05"
+         app:layout_constraintTop_toBottomOf="@id/tvDialogTitle"
+         android:id="@+id/tvProfessorsLabel"
+         android:text="Professors" />
+
+    <androidx.recyclerview.widget.RecyclerView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:layout_marginTop="4dp"
+         app:layout_constraintTop_toBottomOf="@id/tvProfessorsLabel"
+         android:id="@+id/rvProfessors" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:visibility="gone"
+         app:layout_constraintStart_toStartOf="parent"
+         android:textSize="13.5sp"
+         android:textColor="@color/text_hint"
+         app:layout_constraintTop_toBottomOf="@id/tvProfessorsLabel"
+         android:paddingTop="6dp"
+         android:id="@+id/tvNoProfessors"
+         android:text="No professor assigned" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         app:layout_constraintStart_toStartOf="parent"
+         android:textSize="13sp"
+         android:textAllCaps="true"
+         android:textColor="@color/text_hint"
+         android:layout_marginTop="18dp"
+         android:letterSpacing="0.05"
+         app:layout_constraintTop_toBottomOf="@id/rvProfessors"
+         android:id="@+id/tvModeratorLabel"
+         android:text="Moderator" />
+
+    <androidx.recyclerview.widget.RecyclerView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:layout_marginTop="4dp"
+         app:layout_constraintTop_toBottomOf="@id/tvModeratorLabel"
+         android:id="@+id/rvModerators" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:visibility="gone"
+         app:layout_constraintStart_toStartOf="parent"
+         android:textSize="13.5sp"
+         android:textColor="@color/text_hint"
+         app:layout_constraintTop_toBottomOf="@id/tvModeratorLabel"
+         android:paddingTop="6dp"
+         android:id="@+id/tvNoModerator"
+         android:text="No moderator assigned" />
+
+    <View
+         android:layout_height="1dp"
+         android:layout_width="match_parent"
+         android:background="@color/field_border"
+         android:layout_marginTop="18dp"
+         app:layout_constraintTop_toBottomOf="@id/rvModerators"
+         android:id="@+id/dividerManagement" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         app:layout_constraintStart_toStartOf="parent"
+         android:textSize="12.5sp"
+         android:textColor="@color/text_hint"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:layout_marginTop="14dp"
+         app:layout_constraintTop_toBottomOf="@id/dividerManagement"
+         android:id="@+id/tvManagementNote"
+         android:text="Only the professors and moderator listed above can add, edit, or delete units and notes in this subject." />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:clickable="true"
+         android:padding="10dp"
+         android:textColor="@color/satin_blue"
+         android:layout_marginTop="14dp"
+         app:layout_constraintTop_toBottomOf="@id/tvManagementNote"
+         android:focusable="true"
+         android:background="?attr/selectableItemBackgroundBorderless"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:id="@+id/btnCloseManagement"
+         android:text="Close"
+         android:textStyle="bold" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

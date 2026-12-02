@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:paddingEnd="16dp"
+     android:gravity="center_vertical"
+     android:clickable="true"
+     android:orientation="horizontal"
+     android:paddingBottom="14dp"
+     android:paddingStart="14dp"
+     android:layout_marginTop="12dp"
+     android:focusable="true"
+     android:paddingTop="14dp">
+
+    <TextView
+         android:layout_height="42dp"
+         android:layout_width="42dp"
+         android:gravity="center"
+         android:textSize="17sp"
+         android:textStyle="bold"
+         android:id="@+id/tvOptionLetter" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         android:textSize="17sp"
+         android:textColor="@color/navy_blue"
+         android:layout_marginStart="16dp"
+         android:layout_weight="1"
+         android:id="@+id/tvOptionText" />
+
+</LinearLayout>

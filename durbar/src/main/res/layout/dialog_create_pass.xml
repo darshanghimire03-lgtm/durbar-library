@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:background="@drawable/bg_ac_dialog"
+     android:padding="24dp"
+     android:orientation="vertical">
+
+    <FrameLayout
+         android:layout_height="48dp"
+         android:layout_width="48dp"
+         android:background="@drawable/bg_ac_tile"
+         android:backgroundTint="@color/ac_orange_soft">
+
+        <ImageView
+             android:layout_height="22dp"
+             android:layout_width="22dp"
+             android:src="@drawable/ic_lock"
+             app:tint="@color/ac_orange"
+             android:layout_gravity="center" />
+
+    </FrameLayout>
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:textSize="20sp"
+         android:textColor="@color/navy_blue"
+         android:layout_marginTop="16dp"
+         android:textStyle="bold"
+         android:id="@+id/tvCreatePassTitle"
+         android:text="Change Password" />
+
+    <FrameLayout
+         android:layout_height="54dp"
+         android:layout_width="match_parent"
+         android:layout_marginTop="20dp"
+         android:id="@+id/frameOldPass">
+
+        <EditText
+             android:layout_height="match_parent"
+             android:layout_width="match_parent"
+             android:paddingEnd="48dp"
+             android:paddingStart="16dp"
+             android:background="@drawable/bg_ac_input"
+             android:hint="Old password"
+             android:textColorHint="@color/text_hint"
+             android:textColor="@color/navy_blue"
+             android:textSize="15sp"
+             android:maxLines="1"
+             android:inputType="textPassword"
+             android:id="@+id/etOldPass" />
+
+        <ImageView
+             android:layout_height="24dp"
+             android:layout_width="24dp"
+             android:layout_marginEnd="14dp"
+             android:src="@drawable/ic_eye_closed"
+             android:background="?attr/selectableItemBackgroundBorderless"
+             android:clickable="true"
+             android:focusable="true"
+             app:tint="@color/text_hint"
+             android:id="@+id/ivToggleOldPass"
+             android:layout_gravity="center_vertical|end" />
+
+    </FrameLayout>
+
+    <FrameLayout
+         android:layout_height="54dp"
+         android:layout_width="match_parent"
+         android:layout_marginTop="12dp">
+
+        <EditText
+             android:layout_height="match_parent"
+             android:layout_width="match_parent"
+             android:paddingEnd="48dp"
+             android:paddingStart="16dp"
+             android:background="@drawable/bg_ac_input"
+             android:hint="New password"
+             android:textColorHint="@color/text_hint"
+             android:textColor="@color/navy_blue"
+             android:textSize="15sp"
+             android:maxLines="1"
+             android:inputType="textPassword"
+             android:id="@+id/etNewPass" />
+
+        <ImageView
+             android:layout_height="24dp"
+             android:layout_width="24dp"
+             android:layout_marginEnd="14dp"
+             android:src="@drawable/ic_eye_closed"
+             android:background="?attr/selectableItemBackgroundBorderless"
+             android:clickable="true"
+             android:focusable="true"
+             app:tint="@color/text_hint"
+             android:id="@+id/ivToggleNewPass"
+             android:layout_gravity="center_vertical|end" />
+
+    </FrameLayout>
+
+    <FrameLayout
+         android:layout_height="54dp"
+         android:layout_width="match_parent"
+         android:layout_marginTop="12dp">
+
+        <EditText
+             android:layout_height="match_parent"
+             android:layout_width="match_parent"
+             android:paddingEnd="48dp"
+             android:paddingStart="16dp"
+             android:background="@drawable/bg_ac_input"
+             android:hint="Confirm password"
+             android:textColorHint="@color/text_hint"
+             android:textColor="@color/navy_blue"
+             android:textSize="15sp"
+             android:maxLines="1"
+             android:inputType="textPassword"
+             android:id="@+id/etConfirmPass" />
+
+        <ImageView
+             android:layout_height="24dp"
+             android:layout_width="24dp"
+             android:layout_marginEnd="14dp"
+             android:src="@drawable/ic_eye_closed"
+             android:background="?attr/selectableItemBackgroundBorderless"
+             android:clickable="true"
+             android:focusable="true"
+             app:tint="@color/text_hint"
+             android:id="@+id/ivToggleConfirmPass"
+             android:layout_gravity="center_vertical|end" />
+
+    </FrameLayout>
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:orientation="horizontal"
+         android:layout_marginTop="24dp">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:layout_weight="1"
+             android:layout_marginEnd="6dp"
+             android:background="@drawable/bg_ac_btn_soft"
+             android:foreground="?attr/selectableItemBackground"
+             android:gravity="center"
+             android:padding="14dp"
+             android:clickable="true"
+             android:focusable="true"
+             android:textColor="@color/navy_blue"
+             android:textStyle="bold"
+             android:id="@+id/tvCreatePassCancel"
+             android:text="Cancel" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:layout_weight="1"
+             android:layout_marginStart="6dp"
+             android:background="@drawable/bg_ac_btn_primary"
+             android:foreground="?attr/selectableItemBackground"
+             android:gravity="center"
+             android:padding="14dp"
+             android:clickable="true"
+             android:focusable="true"
+             android:textColor="@color/white"
+             android:textStyle="bold"
+             android:id="@+id/tvCreatePassConfirm"
+             android:text="Save changes" />
+
+    </LinearLayout>
+
+</LinearLayout>

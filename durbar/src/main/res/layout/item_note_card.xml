@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     xmlns:tools="http://schemas.android.com/tools"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:layout_marginBottom="14dp"
+     android:background="@drawable/bg_settings_card"
+     android:clickable="true"
+     android:clipToOutline="true"
+     android:focusable="true"
+     android:id="@+id/itemNoteContainer"
+     android:foreground="?attr/selectableItemBackground">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:padding="20dp">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             app:layout_constraintTop_toTopOf="parent"
+             android:ellipsize="end"
+             app:layout_constraintStart_toStartOf="parent"
+             android:textSize="20sp"
+             android:textColor="@color/navy_blue"
+             app:layout_constraintEnd_toEndOf="parent"
+             tools:text="1. Introduction of computer"
+             android:maxLines="2"
+             android:id="@+id/tvNoteTitle"
+             android:textStyle="bold" />
+
+        <FrameLayout
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             app:layout_constraintStart_toStartOf="parent"
+             app:layout_constraintEnd_toEndOf="parent"
+             android:layout_marginTop="8dp"
+             app:layout_constraintTop_toBottomOf="@id/tvNoteTitle"
+             android:id="@+id/containerNoteDescription">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:textSize="16sp"
+                 android:textColor="#8A94AD"
+                 android:lineSpacingMultiplier="1.1"
+                 tools:text="This is divided into different parts this is part 1"
+                 android:id="@+id/tvNoteDescription" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:visibility="gone"
+                 android:clickable="true"
+                 android:textSize="13sp"
+                 android:textColor="@color/satin_blue"
+                 android:paddingStart="8dp"
+                 android:focusable="true"
+                 android:layout_gravity="bottom|end"
+                 android:background="?attr/selectableItemBackground"
+                 android:id="@+id/btnExpandNoteDescription"
+                 android:paddingTop="4dp"
+                 android:text="Show more"
+                 android:textStyle="bold" />
+
+        </FrameLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:orientation="horizontal"
+             app:layout_constraintStart_toStartOf="parent"
+             app:layout_constraintEnd_toEndOf="parent"
+             android:layout_marginTop="10dp"
+             app:layout_constraintTop_toBottomOf="@id/containerNoteDescription"
+             android:id="@+id/containerPhotos">
+
+        </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:orientation="vertical"
+             app:layout_constraintStart_toStartOf="parent"
+             app:layout_constraintEnd_toEndOf="parent"
+             android:layout_marginTop="4dp"
+             app:layout_constraintTop_toBottomOf="@id/containerPhotos"
+             android:id="@+id/containerPdfs">
+
+        </LinearLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:orientation="vertical"
+             app:layout_constraintStart_toStartOf="parent"
+             app:layout_constraintEnd_toEndOf="parent"
+             android:layout_marginTop="4dp"
+             app:layout_constraintTop_toBottomOf="@id/containerPdfs"
+             android:id="@+id/containerYoutubeLinks">
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

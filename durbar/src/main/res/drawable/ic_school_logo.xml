@@ -1,0 +1,80 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="110dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Shield outline -->
+    <path
+        android:pathData="M50,3 L90,18 L90,48 C90,72 72,90 50,97 C28,90 10,72 10,48 L10,18 Z"
+        android:fillColor="#3C7EFC" />
+
+    <path
+        android:pathData="M50,3 L90,18 L90,48 C90,72 72,90 50,97 C28,90 10,72 10,48 L10,18 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000" />
+
+    <!-- Flame -->
+    <path
+        android:pathData="M50,20 C47,25 44,29 44,33 C44,37.4 46.7,40 50,40 C53.3,40 56,37.4 56,33 C56,29 53,25 50,20 Z M50,24 C51.5,27 53,29.5 53,32 C53,34 51.7,35.5 50,35.5 C48.3,35.5 47,34 47,32 C47,29.5 48.5,27 50,24 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Book base -->
+    <path
+        android:pathData="M28,42 L50,38 L72,42 L72,58 L50,54 L28,58 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Book spine line -->
+    <path
+        android:pathData="M50,38 L50,54"
+        android:strokeColor="#3C7EFC"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000" />
+
+    <!-- Book page lines left -->
+    <path
+        android:pathData="M31,45 L47,42.5 M31,49 L47,46.8 M31,53 L47,51"
+        android:strokeColor="#3C7EFC"
+        android:strokeWidth="0.8"
+        android:fillColor="#00000000" />
+
+    <!-- Book page lines right -->
+    <path
+        android:pathData="M53,42.5 L69,45 M53,46.8 L69,49 M53,51 L69,53"
+        android:strokeColor="#3C7EFC"
+        android:strokeWidth="0.8"
+        android:fillColor="#00000000" />
+
+    <!-- Left laurel branch -->
+    <path
+        android:pathData="M28,44 C24,46 21,49 19,53 C21,52 23,51.5 25,52.5 C22,54 20,57 19,60 C21.5,59 23.5,58.5 25.5,59.5 C23,61.5 21.5,64.5 21,68"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:fillColor="#00000000" />
+
+    <!-- Right laurel branch -->
+    <path
+        android:pathData="M72,44 C76,46 79,49 81,53 C79,52 77,51.5 75,52.5 C78,54 80,57 81,60 C78.5,59 76.5,58.5 74.5,59.5 C77,61.5 78.5,64.5 79,68"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:fillColor="#00000000" />
+
+    <!-- DARBAR HIGH text background bar -->
+    <path
+        android:pathData="M22,63 L78,63 L78,74 L22,74 Z"
+        android:fillColor="#3C7EFC" />
+
+    <!-- Star -->
+    <path
+        android:pathData="M50,78 L52,83 L57.5,83.3 L53.2,86.7 L54.8,92 L50,89 L45.2,92 L46.8,86.7 L42.5,83.3 L48,83 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Small decorative side marks near star -->
+    <path
+        android:pathData="M37,80 L40,83 L37,86 M63,80 L60,83 L63,86"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000" />
+
+</vector>

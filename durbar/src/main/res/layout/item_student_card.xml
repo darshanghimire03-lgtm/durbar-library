@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     xmlns:tools="http://schemas.android.com/tools"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:layout_marginBottom="12dp"
+     android:background="@drawable/card_border_bg"
+     android:gravity="center_vertical"
+     android:clickable="true"
+     android:padding="12dp"
+     android:orientation="horizontal"
+     android:focusable="true"
+     android:foreground="?attr/selectableItemBackground">
+
+    <de.hdodenhof.circleimageview.CircleImageView
+         android:layout_height="48dp"
+         android:layout_width="48dp"
+         android:scaleType="centerCrop"
+         android:src="@drawable/ic_default_profile"
+         app:civ_border_width="1dp"
+         app:civ_border_color="@color/field_border"
+         android:id="@+id/ivStudentPhoto" />
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         android:orientation="vertical"
+         android:layout_marginStart="14dp"
+         android:layout_weight="1">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:ellipsize="end"
+             android:textSize="15sp"
+             android:textColor="@color/navy_blue"
+             tools:text="Darshan Ghimire"
+             android:maxLines="1"
+             android:id="@+id/tvStudentName"
+             android:textStyle="bold" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:ellipsize="end"
+             android:textSize="12.5sp"
+             android:textColor="@color/text_hint"
+             android:layout_marginTop="2dp"
+             android:maxLines="1"
+             android:id="@+id/tvStudentSubject" />
+
+    </LinearLayout>
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:paddingEnd="12dp"
+         android:background="@drawable/bg_role_pill"
+         android:paddingBottom="5dp"
+         android:textSize="11.5sp"
+         android:textColor="@color/white"
+         android:paddingStart="12dp"
+         tools:text="Captain"
+         android:id="@+id/tvStudentRoleBadge"
+         android:paddingTop="5dp"
+         android:textStyle="bold" />
+
+    <ImageView
+         android:layout_height="32dp"
+         android:layout_width="32dp"
+         android:layout_marginStart="6dp"
+         android:padding="6dp"
+         android:visibility="gone"
+         android:src="@drawable/ic_more_vert"
+         app:tint="@color/navy_blue"
+         android:background="?attr/selectableItemBackgroundBorderless"
+         android:clickable="true"
+         android:focusable="true"
+         android:id="@+id/btnStudentOptions" />
+
+</LinearLayout>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="@color/white"
+     android:clickable="true"
+     android:orientation="vertical"
+     android:focusable="true">
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:paddingEnd="16dp"
+         android:gravity="center_vertical"
+         android:orientation="horizontal"
+         android:paddingBottom="8dp"
+         android:paddingStart="8dp"
+         android:paddingTop="12dp">
+
+        <ImageView
+             android:layout_height="44dp"
+             android:layout_width="44dp"
+             android:contentDescription="Back"
+             android:src="@drawable/ic_back_arrow"
+             android:background="?attr/selectableItemBackgroundBorderless"
+             android:clickable="true"
+             android:padding="11dp"
+             app:tint="@color/navy_blue"
+             android:focusable="true"
+             android:id="@+id/btnSearchBack" />
+
+        <LinearLayout
+             android:layout_height="44dp"
+             android:layout_width="0dp"
+             android:paddingEnd="6dp"
+             android:background="@drawable/bg_search_bar"
+             android:gravity="center_vertical"
+             android:orientation="horizontal"
+             android:paddingStart="14dp"
+             android:layout_marginStart="4dp"
+             android:layout_weight="1">
+
+            <ImageView
+                 android:layout_height="20dp"
+                 android:layout_width="20dp"
+                 android:src="@drawable/ic_search"
+                 android:importantForAccessibility="no" />
+
+            <EditText
+                 android:layout_height="match_parent"
+                 android:layout_width="0dp"
+                 android:imeOptions="actionSearch"
+                 android:importantForAutofill="no"
+                 android:textSize="15sp"
+                 android:singleLine="true"
+                 android:textColor="@color/navy_blue"
+                 android:layout_marginStart="10dp"
+                 android:background="@null"
+                 android:hint="Search chats, groups or people"
+                 android:textColorHint="@color/text_hint"
+                 android:maxLines="1"
+                 android:layout_weight="1"
+                 android:inputType="text"
+                 android:id="@+id/etChatSearch" />
+
+            <ImageView
+                 android:layout_height="34dp"
+                 android:layout_width="34dp"
+                 android:visibility="gone"
+                 android:contentDescription="Clear"
+                 android:src="@drawable/ic_close_dark"
+                 android:background="?attr/selectableItemBackgroundBorderless"
+                 android:clickable="true"
+                 android:padding="7dp"
+                 android:focusable="true"
+                 android:id="@+id/btnSearchClear" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <com.google.android.material.chip.ChipGroup
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:paddingEnd="16dp"
+         app:singleSelection="true"
+         app:singleLine="true"
+         app:chipSpacingHorizontal="8dp"
+         android:paddingBottom="8dp"
+         android:paddingStart="16dp"
+         app:selectionRequired="true"
+         android:id="@+id/searchChipGroup">
+
+        <com.google.android.material.chip.Chip
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             app:checkedIconVisible="false"
+             app:chipStrokeWidth="0dp"
+             android:textColor="@color/chip_text"
+             style="@style/Widget.MaterialComponents.Chip.Choice"
+             android:checked="true"
+             app:chipBackgroundColor="@color/chip_bg"
+             android:id="@+id/chipSearchAll"
+             android:text="All" />
+
+        <com.google.android.material.chip.Chip
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             app:checkedIconVisible="false"
+             app:chipStrokeWidth="0dp"
+             android:textColor="@color/chip_text"
+             style="@style/Widget.MaterialComponents.Chip.Choice"
+             app:chipBackgroundColor="@color/chip_bg"
+             android:id="@+id/chipSearchChats"
+             android:text="Chats" />
+
+        <com.google.android.material.chip.Chip
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             app:checkedIconVisible="false"
+             app:chipStrokeWidth="0dp"
+             android:textColor="@color/chip_text"
+             style="@style/Widget.MaterialComponents.Chip.Choice"
+             app:chipBackgroundColor="@color/chip_bg"
+             android:id="@+id/chipSearchGroups"
+             android:text="Groups" />
+
+        <com.google.android.material.chip.Chip
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             app:checkedIconVisible="false"
+             app:chipStrokeWidth="0dp"
+             android:textColor="@color/chip_text"
+             style="@style/Widget.MaterialComponents.Chip.Choice"
+             app:chipBackgroundColor="@color/chip_bg"
+             android:id="@+id/chipSearchPeople"
+             android:text="People" />
+
+    </com.google.android.material.chip.ChipGroup>
+
+    <FrameLayout
+         android:layout_height="0dp"
+         android:layout_width="match_parent"
+         android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+             android:layout_height="match_parent"
+             android:layout_width="match_parent"
+             android:paddingBottom="16dp"
+             android:clipToPadding="false"
+             android:id="@+id/searchRecycler" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:paddingEnd="32dp"
+             android:gravity="center"
+             android:textSize="15sp"
+             android:textColor="@color/text_hint"
+             android:paddingStart="32dp"
+             android:id="@+id/searchEmpty"
+             android:layout_gravity="center" />
+
+    </FrameLayout>
+
+</LinearLayout>

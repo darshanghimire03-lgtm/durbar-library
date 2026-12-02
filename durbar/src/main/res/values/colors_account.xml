@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ac_bg">#F4F7FD</color>
+    <color name="ac_input">#F1F4FB</color>
+    <color name="ac_input_focus">#E4ECFF</color>
+    <color name="ac_btn_soft">#EDF1FA</color>
+    <color name="ac_text_secondary">#7A86A3</color>
+    <color name="ac_blue_soft">#E8EFFF</color>
+    <color name="ac_violet_soft">#EFE9FF</color>
+    <color name="ac_violet">#7C4DFF</color>
+    <color name="ac_green_soft">#E1F7EC</color>
+    <color name="ac_green">#1FA971</color>
+    <color name="ac_orange_soft">#FFF0DC</color>
+    <color name="ac_orange">#F59E0B</color>
+    <color name="ac_red_soft">#FDEAEA</color>
+    <color name="ac_hero_start">#1E3A8A</color>
+    <color name="ac_hero_mid">#4338CA</color>
+    <color name="ac_hero_end">#7C4DFF</color>
+    <color name="ac_glass">#33FFFFFF</color>
+</resources>

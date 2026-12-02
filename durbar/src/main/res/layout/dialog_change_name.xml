@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:background="@drawable/bg_ac_dialog"
+     android:padding="24dp"
+     android:orientation="vertical">
+
+    <FrameLayout
+         android:layout_height="48dp"
+         android:layout_width="48dp"
+         android:background="@drawable/bg_ac_tile"
+         android:backgroundTint="@color/ac_blue_soft">
+
+        <ImageView
+             android:layout_height="22dp"
+             android:layout_width="22dp"
+             android:src="@drawable/ic_person"
+             app:tint="@color/satin_blue"
+             android:layout_gravity="center" />
+
+    </FrameLayout>
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:textSize="20sp"
+         android:textColor="@color/navy_blue"
+         android:layout_marginTop="16dp"
+         android:textStyle="bold"
+         android:id="@+id/tvChangeNameTitle"
+         android:text="Change Name" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:textSize="13sp"
+         android:textColor="@color/ac_text_secondary"
+         android:layout_marginTop="4dp"
+         android:text="This is how others see you in Durbar." />
+
+    <EditText
+         android:layout_height="54dp"
+         android:layout_width="match_parent"
+         android:textSize="15sp"
+         android:textColor="@color/navy_blue"
+         android:paddingStart="16dp"
+         android:layout_marginTop="20dp"
+         android:paddingEnd="16dp"
+         android:background="@drawable/bg_ac_input"
+         android:hint="Full name"
+         android:textColorHint="@color/text_hint"
+         android:maxLength="40"
+         android:maxLines="1"
+         android:inputType="textPersonName|textCapWords"
+         android:id="@+id/etNewName" />
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:orientation="horizontal"
+         android:layout_marginTop="24dp">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:layout_marginEnd="6dp"
+             android:clickable="true"
+             android:padding="14dp"
+             android:textColor="@color/navy_blue"
+             android:focusable="true"
+             android:foreground="?attr/selectableItemBackground"
+             android:background="@drawable/bg_ac_btn_soft"
+             android:gravity="center"
+             android:layout_weight="1"
+             android:textStyle="bold"
+             android:id="@+id/tvChangeNameCancel"
+             android:text="Cancel" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:clickable="true"
+             android:padding="14dp"
+             android:textColor="@color/white"
+             android:layout_marginStart="6dp"
+             android:focusable="true"
+             android:foreground="?attr/selectableItemBackground"
+             android:background="@drawable/bg_ac_btn_primary"
+             android:gravity="center"
+             android:layout_weight="1"
+             android:textStyle="bold"
+             android:id="@+id/tvChangeNameSave"
+             android:text="Save changes" />
+
+    </LinearLayout>
+
+</LinearLayout>

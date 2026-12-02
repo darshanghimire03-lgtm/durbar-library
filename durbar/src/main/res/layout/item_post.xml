@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     xmlns:tools="http://schemas.android.com/tools"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:layout_marginEnd="16dp"
+     android:background="@drawable/bg_post_card"
+     android:padding="14dp"
+     android:layout_marginTop="16dp"
+     android:layout_marginStart="16dp">
+
+    <FrameLayout
+         android:layout_height="40dp"
+         android:layout_width="40dp"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         android:id="@+id/flPostAuthorIcon">
+
+        <ImageView
+             android:layout_height="40dp"
+             android:layout_width="40dp"
+             android:scaleType="centerCrop"
+             android:src="@drawable/ic_default_profile"
+             android:background="@drawable/circle_image_bg"
+             android:id="@+id/ivPostAuthorIcon" />
+
+    </FrameLayout>
+
+    <ImageView
+         android:layout_height="30dp"
+         android:layout_width="30dp"
+         android:contentDescription="Post options"
+         android:src="@drawable/ic_more_vert"
+         android:background="?attr/selectableItemBackgroundBorderless"
+         app:layout_constraintTop_toTopOf="@id/flPostAuthorIcon"
+         android:padding="5dp"
+         app:tint="@color/navy_blue"
+         app:layout_constraintEnd_toEndOf="parent"
+         app:layout_constraintBottom_toBottomOf="@id/flPostAuthorIcon"
+         android:id="@+id/ivPostMenu" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         app:layout_constrainedWidth="true"
+         app:layout_constraintHorizontal_bias="0"
+         android:ellipsize="end"
+         android:textSize="14sp"
+         android:textColor="@color/navy_blue"
+         app:layout_constraintStart_toEndOf="@id/flPostAuthorIcon"
+         app:layout_constraintEnd_toStartOf="@id/ivPostAuthorVerifiedBadge"
+         android:layout_marginStart="10dp"
+         app:layout_constraintTop_toTopOf="@id/flPostAuthorIcon"
+         android:maxLines="1"
+         app:layout_constraintHorizontal_chainStyle="packed"
+         android:id="@+id/tvPostAuthorEmail"
+         android:textStyle="bold" />
+
+    <ImageView
+         android:layout_height="13dp"
+         android:layout_width="13dp"
+         android:visibility="gone"
+         android:layout_marginEnd="6dp"
+         android:scaleType="centerCrop"
+         tools:visibility="visible"
+         app:layout_constraintTop_toTopOf="@id/tvPostAuthorEmail"
+         app:layout_constraintStart_toEndOf="@id/tvPostAuthorEmail"
+         app:layout_constraintEnd_toStartOf="@id/ivPostMenu"
+         app:layout_constraintBottom_toBottomOf="@id/tvPostAuthorEmail"
+         android:layout_marginStart="4dp"
+         android:id="@+id/ivPostAuthorVerifiedBadge" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:textSize="11sp"
+         android:textColor="@color/satin_blue"
+         app:layout_constraintStart_toEndOf="@id/flPostAuthorIcon"
+         android:layout_marginStart="10dp"
+         tools:text="Student"
+         app:layout_constraintTop_toBottomOf="@id/tvPostAuthorEmail"
+         android:id="@+id/tvPostAuthorRole" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:layout_marginEnd="6dp"
+         app:layout_constrainedWidth="true"
+         app:layout_constraintHorizontal_bias="0"
+         android:ellipsize="end"
+         android:textSize="11sp"
+         android:textColor="@color/text_hint"
+         app:layout_constraintStart_toEndOf="@id/tvPostAuthorRole"
+         app:layout_constraintEnd_toStartOf="@id/ivPostMenu"
+         android:layout_marginStart="4dp"
+         tools:text="• 2h ago"
+         app:layout_constraintBaseline_toBaselineOf="@id/tvPostAuthorRole"
+         android:maxLines="1"
+         android:id="@+id/tvPostCreatedAt" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         android:visibility="gone"
+         android:textSize="14sp"
+         android:textColor="@color/black"
+         android:layout_marginTop="12dp"
+         tools:text="School will remain closed tomorrow due to heavy rainfall."
+         android:lineSpacingExtra="2dp"
+         app:layout_constraintTop_toBottomOf="@id/flPostAuthorIcon"
+         tools:visibility="visible"
+         app:layout_constraintStart_toStartOf="parent"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:id="@+id/tvPostText" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:visibility="gone"
+         android:clickable="true"
+         android:textSize="13sp"
+         android:textColor="@color/satin_blue"
+         android:layout_marginTop="4dp"
+         app:layout_constraintTop_toBottomOf="@id/tvPostText"
+         android:focusable="true"
+         tools:visibility="visible"
+         app:layout_constraintStart_toStartOf="parent"
+         android:paddingBottom="2dp"
+         android:id="@+id/tvPostSeeMore"
+         android:paddingTop="2dp"
+         android:text="See more"
+         android:textStyle="bold" />
+
+    <ImageView
+         android:layout_height="0dp"
+         android:layout_width="0dp"
+         android:visibility="gone"
+         app:layout_constraintDimensionRatio="H,4:3"
+         android:layout_marginTop="10dp"
+         app:layout_constraintTop_toBottomOf="@id/tvPostSeeMore"
+         android:scaleType="centerCrop"
+         android:background="@drawable/rounded_post_image_bg"
+         tools:visibility="visible"
+         app:layout_constraintStart_toStartOf="parent"
+         android:clipToOutline="true"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:id="@+id/ivPostImage" />
+
+    <FrameLayout
+         android:layout_height="0dp"
+         android:layout_width="0dp"
+         android:visibility="gone"
+         android:background="@drawable/rounded_post_image_bg"
+         app:layout_constraintDimensionRatio="H,4:3"
+         app:layout_constraintStart_toStartOf="parent"
+         android:clipToOutline="true"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:layout_marginTop="10dp"
+         app:layout_constraintTop_toBottomOf="@id/ivPostImage"
+         android:id="@+id/flPostGallery">
+
+        <LinearLayout
+             android:layout_height="match_parent"
+             android:layout_width="match_parent"
+             android:orientation="horizontal">
+
+            <ImageView
+                 android:layout_height="match_parent"
+                 android:layout_width="0dp"
+                 android:scaleType="centerCrop"
+                 android:contentDescription="Post photo"
+                 android:background="#EEF2F7"
+                 android:layout_weight="1"
+                 android:id="@+id/ivCollage1" />
+
+            <LinearLayout
+                 android:layout_height="match_parent"
+                 android:layout_width="0dp"
+                 android:orientation="vertical"
+                 android:layout_marginStart="2dp"
+                 android:layout_weight="1"
+                 android:id="@+id/llCollageRight">
+
+                <ImageView
+                     android:layout_height="0dp"
+                     android:layout_width="match_parent"
+                     android:scaleType="centerCrop"
+                     android:contentDescription="Post photo"
+                     android:background="#EEF2F7"
+                     android:layout_weight="1"
+                     android:id="@+id/ivCollage2" />
+
+                <FrameLayout
+                     android:layout_height="0dp"
+                     android:layout_width="match_parent"
+                     android:layout_marginTop="2dp"
+                     android:layout_weight="1"
+                     android:id="@+id/flCollage3">
+
+                    <ImageView
+                         android:layout_height="match_parent"
+                         android:layout_width="match_parent"
+                         android:scaleType="centerCrop"
+                         android:contentDescription="Post photo"
+                         android:background="#EEF2F7"
+                         android:id="@+id/ivCollage3" />
+
+                    <TextView
+                         android:layout_height="match_parent"
+                         android:layout_width="match_parent"
+                         android:visibility="gone"
+                         android:gravity="center"
+                         android:background="#99000000"
+                         android:textSize="26sp"
+                         android:textColor="@color/white"
+                         tools:text="+2"
+                         android:textStyle="bold"
+                         android:id="@+id/tvCollageMore" />
+
+                </FrameLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         android:visibility="gone"
+         android:background="@drawable/bg_post_media_card"
+         android:clickable="true"
+         tools:visibility="visible"
+         app:layout_constraintStart_toStartOf="parent"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:layout_marginTop="10dp"
+         app:layout_constraintTop_toBottomOf="@id/flPostGallery"
+         android:focusable="true"
+         android:id="@+id/youtubePreviewCard">
+
+        <ImageView
+             android:layout_height="0dp"
+             android:layout_width="0dp"
+             android:scaleType="centerCrop"
+             android:background="@drawable/youtube_thumb_top_rounded_bg"
+             app:layout_constraintTop_toTopOf="parent"
+             app:layout_constraintDimensionRatio="H,16:9"
+             app:layout_constraintStart_toStartOf="parent"
+             android:clipToOutline="true"
+             app:layout_constraintEnd_toEndOf="parent"
+             android:id="@+id/ivYoutubeThumb" />
+
+        <ImageView
+             android:layout_height="52dp"
+             android:layout_width="52dp"
+             android:src="@drawable/ic_play_filled"
+             app:layout_constraintTop_toTopOf="@id/ivYoutubeThumb"
+             app:tint="@color/white"
+             app:layout_constraintStart_toStartOf="@id/ivYoutubeThumb"
+             app:layout_constraintEnd_toEndOf="@id/ivYoutubeThumb"
+             app:layout_constraintBottom_toBottomOf="@id/ivYoutubeThumb"
+             android:id="@+id/ivYoutubePlayIcon" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:padding="10dp"
+             app:layout_constraintStart_toStartOf="parent"
+             android:textSize="13sp"
+             android:textColor="@color/navy_blue"
+             app:layout_constraintEnd_toEndOf="parent"
+             app:layout_constraintTop_toBottomOf="@id/ivYoutubeThumb"
+             android:id="@+id/tvYoutubeLabel"
+             android:text="Watch on YouTube"
+             android:textStyle="bold" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+         android:layout_height="1dp"
+         android:layout_width="0dp"
+         android:background="#1F0A1A3D"
+         app:layout_constraintStart_toStartOf="parent"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:layout_marginTop="12dp"
+         app:layout_constraintTop_toBottomOf="@id/youtubePreviewCard"
+         android:id="@+id/vPostDivider" />
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         android:gravity="center_vertical"
+         android:orientation="horizontal"
+         app:layout_constraintStart_toStartOf="parent"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:layout_marginTop="6dp"
+         app:layout_constraintBottom_toBottomOf="parent"
+         app:layout_constraintTop_toBottomOf="@id/vPostDivider"
+         android:id="@+id/llPostActions">
+
+        <ImageView
+             android:layout_height="36dp"
+             android:layout_width="36dp"
+             android:contentDescription="Love"
+             android:src="@drawable/ic_favorite_border"
+             android:background="?attr/selectableItemBackgroundBorderless"
+             android:clickable="true"
+             android:padding="7dp"
+             app:tint="@color/navy_blue"
+             android:focusable="true"
+             android:id="@+id/ivPostLike" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:visibility="gone"
+             tools:visibility="visible"
+             android:textSize="13sp"
+             android:textColor="@color/navy_blue"
+             android:layout_marginStart="-2dp"
+             tools:text="1"
+             android:id="@+id/tvPostLikeCount"
+             android:textStyle="bold" />
+
+        <ImageView
+             android:layout_height="36dp"
+             android:layout_width="36dp"
+             android:contentDescription="Comment"
+             android:src="@drawable/ic_comment_outline"
+             android:background="?attr/selectableItemBackgroundBorderless"
+             android:clickable="true"
+             android:padding="7dp"
+             app:tint="@color/navy_blue"
+             android:layout_marginStart="6dp"
+             android:focusable="true"
+             android:id="@+id/ivPostComment" />
+
+        <ImageView
+             android:layout_height="36dp"
+             android:layout_width="36dp"
+             android:contentDescription="Share"
+             android:src="@drawable/ic_share_ios"
+             android:background="?attr/selectableItemBackgroundBorderless"
+             android:clickable="true"
+             android:padding="7dp"
+             app:tint="@color/navy_blue"
+             android:layout_marginStart="6dp"
+             android:focusable="true"
+             android:id="@+id/ivPostShare" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

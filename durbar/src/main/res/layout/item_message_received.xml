@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:paddingEnd="48dp"
+     android:gravity="start|top"
+     android:orientation="horizontal"
+     android:paddingBottom="2dp"
+     android:paddingStart="10dp"
+     android:paddingTop="2dp">
+
+    <de.hdodenhof.circleimageview.CircleImageView
+         android:layout_height="32dp"
+         android:layout_width="32dp"
+         android:layout_marginEnd="6dp"
+         android:contentDescription="Profile picture"
+         android:scaleType="centerCrop"
+         android:src="@drawable/ic_default_profile"
+         android:clickable="true"
+         android:focusable="true"
+         android:id="@+id/ivSenderPhoto" />
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:paddingEnd="8dp"
+         android:background="@drawable/bg_chat_received_bubble"
+         android:orientation="vertical"
+         android:paddingBottom="4dp"
+         android:paddingStart="10dp"
+         android:id="@+id/bubble"
+         android:paddingTop="6dp">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:layout_marginBottom="4dp"
+             android:visibility="gone"
+             android:paddingEnd="8dp"
+             android:background="@drawable/bg_chat_reply_block"
+             android:orientation="vertical"
+             android:paddingBottom="4dp"
+             android:paddingStart="10dp"
+             android:minWidth="120dp"
+             android:id="@+id/replyBlock"
+             android:paddingTop="4dp">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:textSize="12sp"
+                 android:textColor="@color/satin_blue"
+                 android:maxLines="1"
+                 android:id="@+id/tvReplyName"
+                 android:textStyle="bold" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:ellipsize="end"
+                 android:textSize="13sp"
+                 android:textColor="#FF54656F"
+                 android:maxWidth="220dp"
+                 android:maxLines="2"
+                 android:id="@+id/tvReplyText" />
+
+        </LinearLayout>
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="16sp"
+             android:textColor="@color/navy_blue"
+             android:maxWidth="240dp"
+             android:id="@+id/tvMsgText" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="11sp"
+             android:textColor="#FF667781"
+             android:id="@+id/tvMsgTime"
+             android:layout_gravity="end" />
+
+    </LinearLayout>
+
+</LinearLayout>

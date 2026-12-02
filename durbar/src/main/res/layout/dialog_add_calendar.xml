@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:background="@drawable/bg_add_event_sheet"
+     android:fillViewport="true">
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:paddingEnd="20dp"
+         android:orientation="vertical"
+         android:paddingBottom="24dp"
+         android:paddingStart="20dp"
+         android:paddingTop="12dp">
+
+        <View
+             android:layout_height="4dp"
+             android:layout_width="44dp"
+             android:background="@drawable/bg_event_handle"
+             android:layout_gravity="center_horizontal" />
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="26sp"
+             android:textColor="@color/navy_blue"
+             android:layout_marginTop="18dp"
+             android:id="@+id/tvDialogTitle"
+             android:text="Add event"
+             android:textStyle="bold" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:layout_marginTop="16dp">
+
+            <androidx.constraintlayout.widget.Guideline
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:orientation="vertical"
+                 app:layout_constraintGuide_percent="0.5"
+                 android:id="@+id/guideMid" />
+
+            <com.doroi.plus2.ui.widget.TypeWheelView
+                 android:layout_height="0dp"
+                 android:layout_width="0dp"
+                 android:layout_marginEnd="6dp"
+                 android:background="@drawable/bg_event_input_box"
+                 app:layout_constraintDimensionRatio="H,1:1"
+                 app:layout_constraintEnd_toStartOf="@id/guideMid"
+                 app:layout_constraintStart_toStartOf="parent"
+                 app:layout_constraintTop_toTopOf="parent"
+                 android:id="@+id/wheelType" />
+
+            <LinearLayout
+                 android:layout_height="0dp"
+                 android:layout_width="0dp"
+                 android:gravity="center_vertical"
+                 android:orientation="vertical"
+                 android:layout_marginStart="6dp"
+                 app:layout_constraintDimensionRatio="H,1:1"
+                 app:layout_constraintEnd_toEndOf="parent"
+                 app:layout_constraintStart_toEndOf="@id/guideMid"
+                 app:layout_constraintTop_toTopOf="parent"
+                 android:id="@+id/columnRight">
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:visibility="gone"
+                     android:orientation="vertical"
+                     android:paddingBottom="10dp"
+                     android:id="@+id/layoutTitle">
+
+                    <EditText
+                         android:layout_height="52dp"
+                         android:layout_width="match_parent"
+                         android:textSize="15sp"
+                         android:textColor="@color/navy_blue"
+                         android:singleLine="true"
+                         android:paddingStart="16dp"
+                         android:paddingEnd="16dp"
+                         android:background="@drawable/bg_event_input_pill"
+                         android:hint="Title"
+                         android:textColorHint="#8E9BB5"
+                         android:maxLines="1"
+                         android:inputType="textCapSentences"
+                         android:id="@+id/etEventTitle" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:visibility="gone"
+                     android:orientation="vertical"
+                     android:paddingBottom="10dp"
+                     android:id="@+id/layoutSubjects">
+
+                    <TextView
+                         android:layout_height="52dp"
+                         android:layout_width="match_parent"
+                         android:drawablePadding="8dp"
+                         android:clickable="true"
+                         android:textSize="14sp"
+                         android:textColor="@color/navy_blue"
+                         android:paddingStart="14dp"
+                         android:drawableTint="#2F6BDB"
+                         android:focusable="true"
+                         android:paddingEnd="12dp"
+                         android:background="@drawable/bg_event_input_box"
+                         android:gravity="center_vertical"
+                         android:maxLines="1"
+                         android:ellipsize="end"
+                         android:drawableEnd="@android:drawable/arrow_down_float"
+                         android:text="Subject"
+                         android:id="@+id/tvSubjectDropdown" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:visibility="gone"
+                     android:orientation="vertical"
+                     android:id="@+id/layoutDate">
+
+                    <TextView
+                         android:layout_height="52dp"
+                         android:layout_width="match_parent"
+                         android:drawablePadding="8dp"
+                         android:clickable="true"
+                         android:textSize="14sp"
+                         android:textColor="@color/navy_blue"
+                         android:paddingStart="14dp"
+                         android:drawableTint="#2F6BDB"
+                         android:focusable="true"
+                         android:paddingEnd="12dp"
+                         android:background="@drawable/bg_event_input_box"
+                         android:gravity="center_vertical"
+                         android:maxLines="1"
+                         android:drawableStart="@drawable/ic_calendar"
+                         android:id="@+id/tvStartDate" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:visibility="gone"
+             android:orientation="horizontal"
+             android:layout_marginTop="16dp"
+             android:id="@+id/layoutRange">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:orientation="vertical"
+                 android:layout_marginEnd="6dp"
+                 android:layout_weight="1">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:layout_marginBottom="8dp"
+                     android:textSize="16sp"
+                     android:textColor="@color/satin_blue"
+                     android:text="From"
+                     android:textStyle="bold" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:drawablePadding="8dp"
+                     android:clickable="true"
+                     android:textSize="14sp"
+                     android:textColor="@color/navy_blue"
+                     android:paddingStart="14dp"
+                     android:drawableTint="#2F6BDB"
+                     android:focusable="true"
+                     android:paddingEnd="12dp"
+                     android:background="@drawable/bg_event_input_box"
+                     android:gravity="center_vertical"
+                     android:minHeight="52dp"
+                     android:maxLines="1"
+                     android:drawableStart="@drawable/ic_calendar"
+                     android:id="@+id/tvRangeStart" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:orientation="vertical"
+                 android:layout_marginStart="6dp"
+                 android:layout_weight="1">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:layout_marginBottom="8dp"
+                     android:textSize="16sp"
+                     android:textColor="@color/satin_blue"
+                     android:text="To"
+                     android:textStyle="bold" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:drawablePadding="8dp"
+                     android:clickable="true"
+                     android:textSize="14sp"
+                     android:textColor="@color/navy_blue"
+                     android:paddingStart="14dp"
+                     android:drawableTint="#2F6BDB"
+                     android:focusable="true"
+                     android:paddingEnd="12dp"
+                     android:background="@drawable/bg_event_input_box"
+                     android:gravity="center_vertical"
+                     android:minHeight="52dp"
+                     android:maxLines="1"
+                     android:drawableStart="@drawable/ic_calendar"
+                     android:id="@+id/tvRangeEnd" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:visibility="gone"
+             android:layout_marginTop="16dp"
+             android:id="@+id/layoutMedia">
+
+            <androidx.constraintlayout.widget.Guideline
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:orientation="vertical"
+                 app:layout_constraintGuide_percent="0.5"
+                 android:id="@+id/guideMediaMid" />
+
+            <FrameLayout
+                 android:layout_height="0dp"
+                 android:layout_width="0dp"
+                 android:visibility="gone"
+                 android:layout_marginEnd="6dp"
+                 app:layout_constraintDimensionRatio="H,1:1"
+                 app:layout_constraintEnd_toStartOf="@id/guideMediaMid"
+                 app:layout_constraintStart_toStartOf="parent"
+                 app:layout_constraintTop_toTopOf="parent"
+                 android:id="@+id/layoutPhoto">
+
+                <FrameLayout
+                     android:layout_height="match_parent"
+                     android:layout_width="match_parent"
+                     android:background="@drawable/bg_event_input_box"
+                     android:clickable="true"
+                     android:clipToOutline="true"
+                     android:focusable="true"
+                     android:id="@+id/framePhoto">
+
+                    <ImageView
+                         android:layout_height="match_parent"
+                         android:layout_width="match_parent"
+                         android:visibility="gone"
+                         android:scaleType="centerCrop"
+                         android:contentDescription="Selected photo"
+                         android:id="@+id/ivPickedPhoto" />
+
+                    <LinearLayout
+                         android:layout_height="wrap_content"
+                         android:layout_width="wrap_content"
+                         android:gravity="center"
+                         android:orientation="vertical"
+                         android:layout_gravity="center"
+                         android:id="@+id/layoutPhotoHint">
+
+                        <ImageView
+                             android:layout_height="34dp"
+                             android:layout_width="34dp"
+                             android:src="@drawable/ic_gallery"
+                             app:tint="#2F6BDB" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="wrap_content"
+                             android:textSize="15sp"
+                             android:textColor="#2F6BDB"
+                             android:layout_marginTop="8dp"
+                             android:text="Add photo"
+                             android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                </FrameLayout>
+
+            </FrameLayout>
+
+            <com.doroi.plus2.ui.widget.CountedInputLayout
+                 android:layout_height="0dp"
+                 android:layout_width="0dp"
+                 android:layout_marginStart="6dp"
+                 android:background="@drawable/bg_event_input_box"
+                 app:layout_constraintDimensionRatio="H,1:1"
+                 app:layout_constraintEnd_toEndOf="parent"
+                 app:layout_constraintStart_toStartOf="@id/guideMediaMid"
+                 app:layout_constraintTop_toTopOf="parent"
+                 android:id="@+id/layoutDescription">
+
+                <EditText
+                     android:layout_height="match_parent"
+                     android:layout_width="match_parent"
+                     android:textSize="16sp"
+                     android:textColor="@color/navy_blue"
+                     android:paddingStart="16dp"
+                     android:paddingEnd="16dp"
+                     android:background="@null"
+                     android:gravity="top|start"
+                     android:hint="Add details"
+                     android:minHeight="120dp"
+                     android:textColorHint="#8E9BB5"
+                     android:paddingBottom="34dp"
+                     android:maxLength="200"
+                     android:inputType="textMultiLine|textCapSentences"
+                     android:paddingTop="16dp"
+                     android:id="@+id/etEventDescription" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:layout_marginBottom="12dp"
+                     android:layout_marginEnd="16dp"
+                     android:textSize="13sp"
+                     android:textColor="#8A94AD"
+                     android:layout_gravity="bottom|end"
+                     android:text="0/200"
+                     android:id="@+id/tvDescCount" />
+
+            </com.doroi.plus2.ui.widget.CountedInputLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:visibility="gone"
+             android:orientation="vertical"
+             android:id="@+id/layoutTime">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:orientation="horizontal"
+                 android:layout_marginTop="18dp">
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="0dp"
+                     android:orientation="vertical"
+                     android:layout_weight="1">
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="wrap_content"
+                         android:layout_marginBottom="8dp"
+                         android:textSize="16sp"
+                         android:textColor="@color/satin_blue"
+                         android:text="Starting time"
+                         android:textStyle="bold" />
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="match_parent"
+                         android:drawablePadding="12dp"
+                         android:clickable="true"
+                         android:textSize="15sp"
+                         android:textColor="@color/navy_blue"
+                         android:paddingStart="16dp"
+                         android:drawableTint="#2F6BDB"
+                         android:focusable="true"
+                         android:paddingEnd="12dp"
+                         android:background="@drawable/bg_event_input_box"
+                         android:gravity="center_vertical"
+                         android:minHeight="56dp"
+                         android:drawableStart="@drawable/ic_timer"
+                         android:id="@+id/tvStartTime" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="0dp"
+                     android:orientation="vertical"
+                     android:layout_marginStart="12dp"
+                     android:layout_weight="1">
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="wrap_content"
+                         android:layout_marginBottom="8dp"
+                         android:textSize="16sp"
+                         android:textColor="@color/satin_blue"
+                         android:text="Ending time"
+                         android:textStyle="bold" />
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="match_parent"
+                         android:drawablePadding="12dp"
+                         android:clickable="true"
+                         android:textSize="15sp"
+                         android:textColor="@color/navy_blue"
+                         android:paddingStart="16dp"
+                         android:drawableTint="#2F6BDB"
+                         android:focusable="true"
+                         android:paddingEnd="12dp"
+                         android:background="@drawable/bg_event_input_box"
+                         android:gravity="center_vertical"
+                         android:minHeight="56dp"
+                         android:drawableStart="@drawable/ic_timer"
+                         android:id="@+id/tvEndTime" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+             android:layout_height="58dp"
+             android:layout_width="match_parent"
+             app:backgroundTint="@color/colorPrimary"
+             android:textSize="17sp"
+             app:cornerRadius="29dp"
+             android:textAllCaps="false"
+             android:layout_marginTop="28dp"
+             android:id="@+id/btnSaveEvent"
+             android:text="Save event"
+             android:textStyle="bold" />
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

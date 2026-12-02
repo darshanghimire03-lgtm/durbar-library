@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:background="@drawable/edittext_bg"
+     android:gravity="center_horizontal"
+     android:padding="24dp"
+     android:orientation="vertical"
+     android:backgroundTint="@color/white">
+
+    <de.hdodenhof.circleimageview.CircleImageView
+         android:layout_height="96dp"
+         android:layout_width="96dp"
+         android:src="@drawable/ic_default_profile"
+         app:civ_border_width="2dp"
+         app:civ_border_color="@color/satin_blue"
+         android:id="@+id/ivInviterImage" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:textSize="18sp"
+         android:textColor="@color/navy_blue"
+         android:layout_marginTop="14dp"
+         android:id="@+id/tvInviterName"
+         android:textStyle="bold" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:textSize="13sp"
+         android:textColor="@color/text_hint"
+         android:layout_marginTop="2dp"
+         android:id="@+id/tvInviterRole" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:gravity="center"
+         android:textSize="16sp"
+         android:textColor="@color/black"
+         android:layout_marginTop="18dp"
+         android:id="@+id/tvInviteQuestion" />
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:orientation="horizontal"
+         android:layout_marginTop="22dp">
+
+        <com.google.android.material.button.MaterialButton
+             android:layout_height="48dp"
+             android:layout_width="0dp"
+             android:layout_marginEnd="8dp"
+             app:strokeColor="@color/brand_red"
+             android:textColor="@color/brand_red"
+             app:cornerRadius="24dp"
+             android:backgroundTint="@color/white"
+             android:textAllCaps="false"
+             app:strokeWidth="1.5dp"
+             android:layout_weight="1"
+             android:id="@+id/btnInviteNo"
+             android:text="No"
+             android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+             android:layout_height="48dp"
+             android:layout_width="0dp"
+             app:cornerRadius="24dp"
+             android:backgroundTint="@color/satin_blue"
+             android:textAllCaps="false"
+             android:textColor="@color/white"
+             android:layout_marginStart="8dp"
+             android:layout_weight="1"
+             android:id="@+id/btnInviteYes"
+             android:text="Yes"
+             android:textStyle="bold" />
+
+    </LinearLayout>
+
+</LinearLayout>

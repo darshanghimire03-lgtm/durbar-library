@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     xmlns:tools="http://schemas.android.com/tools"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="@color/white">
+
+    <androidx.core.widget.NestedScrollView
+         android:layout_height="match_parent"
+         android:layout_width="match_parent"
+         android:paddingBottom="24dp"
+         android:clipToPadding="false">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:orientation="vertical">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:layout_marginTop="24dp"
+                 android:layout_marginStart="20dp"
+                 android:layout_marginEnd="16dp"
+                 android:gravity="center_vertical"
+                 android:orientation="horizontal">
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="0dp"
+                     android:layout_weight="1"
+                     android:orientation="vertical">
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="wrap_content"
+                         android:textSize="30sp"
+                         android:textColor="@color/navy_blue"
+                         android:text="Calendar"
+                         android:textStyle="bold" />
+
+                    <TextView
+                         android:layout_height="wrap_content"
+                         android:layout_width="wrap_content"
+                         android:textSize="14sp"
+                         android:textColor="#8A93A8"
+                         android:layout_marginTop="4dp"
+                         android:text="Stay organized, never miss an important day." />
+
+                </LinearLayout>
+
+                <ImageView
+                     android:id="@+id/ivAddEventIcon"
+                     android:layout_height="42dp"
+                     android:layout_width="42dp"
+                     android:layout_marginStart="12dp"
+                     android:src="@drawable/ic_add"
+                     android:clickable="true"
+                     android:padding="11dp"
+                     android:focusable="true"
+                     android:visibility="gone"
+                     android:contentDescription="Add event"
+                     android:background="@drawable/bg_calendar_add"
+                     app:tint="#2A5BD7" />
+
+            </LinearLayout>
+
+            <com.google.android.material.card.MaterialCardView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:layout_marginStart="16dp"
+                 android:layout_marginEnd="16dp"
+                 android:layout_marginTop="20dp"
+                 android:layout_marginBottom="4dp"
+                 android:outlineSpotShadowColor="#330A1A3D"
+                 android:outlineAmbientShadowColor="#140A1A3D"
+                 app:cardBackgroundColor="@color/white"
+                 app:cardCornerRadius="26dp"
+                 app:cardElevation="8dp"
+                 app:strokeWidth="0dp"
+                 tools:targetApi="p">
+
+                <LinearLayout
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:orientation="vertical"
+                     android:paddingBottom="18dp">
+
+                    <LinearLayout
+                         android:layout_height="wrap_content"
+                         android:layout_width="match_parent"
+                         android:paddingEnd="12dp"
+                         android:gravity="center_vertical"
+                         android:orientation="horizontal"
+                         android:paddingStart="12dp"
+                         android:paddingTop="18dp">
+
+                        <ImageView
+                             android:layout_height="40dp"
+                             android:layout_width="40dp"
+                             android:src="@drawable/ic_calendar_chevron_left"
+                             android:contentDescription="Previous month"
+                             android:background="?attr/selectableItemBackgroundBorderless"
+                             android:clickable="true"
+                             android:padding="9dp"
+                             app:tint="@color/navy_blue"
+                             android:focusable="true"
+                             android:id="@+id/btnPrevMonth" />
+
+                        <LinearLayout
+                             android:layout_height="wrap_content"
+                             android:layout_width="0dp"
+                             android:gravity="center"
+                             android:orientation="vertical"
+                             android:layout_weight="1">
+
+                            <TextView
+                                 android:layout_height="wrap_content"
+                                 android:layout_width="wrap_content"
+                                 android:textSize="21sp"
+                                 android:textColor="@color/navy_blue"
+                                 android:id="@+id/tvMonthLabel"
+                                 android:textStyle="bold" />
+
+                            <TextView
+                                 android:layout_height="wrap_content"
+                                 android:layout_width="wrap_content"
+                                 android:textSize="13sp"
+                                 android:textColor="#8A93A8"
+                                 android:layout_marginTop="2dp"
+                                 android:id="@+id/tvMonthSub" />
+
+                        </LinearLayout>
+
+                        <ImageView
+                             android:layout_height="40dp"
+                             android:layout_width="40dp"
+                             android:src="@drawable/ic_calendar_chevron_right"
+                             android:contentDescription="Next month"
+                             android:background="?attr/selectableItemBackgroundBorderless"
+                             android:clickable="true"
+                             android:padding="9dp"
+                             app:tint="@color/navy_blue"
+                             android:focusable="true"
+                             android:id="@+id/btnNextMonth" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                         android:layout_height="wrap_content"
+                         android:layout_width="match_parent"
+                         android:paddingEnd="8dp"
+                         android:orientation="horizontal"
+                         android:paddingBottom="8dp"
+                         android:paddingStart="8dp"
+                         android:paddingTop="18dp">
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="0dp"
+                             android:gravity="center"
+                             android:textSize="12sp"
+                             android:textColor="#E5484D"
+                             android:fontFamily="sans-serif-medium"
+                             android:layout_weight="1"
+                             android:text="SUN" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="0dp"
+                             android:gravity="center"
+                             android:textSize="12sp"
+                             android:textColor="#8A93A8"
+                             android:fontFamily="sans-serif-medium"
+                             android:layout_weight="1"
+                             android:text="MON" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="0dp"
+                             android:gravity="center"
+                             android:textSize="12sp"
+                             android:textColor="#8A93A8"
+                             android:fontFamily="sans-serif-medium"
+                             android:layout_weight="1"
+                             android:text="TUE" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="0dp"
+                             android:gravity="center"
+                             android:textSize="12sp"
+                             android:textColor="#8A93A8"
+                             android:fontFamily="sans-serif-medium"
+                             android:layout_weight="1"
+                             android:text="WED" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="0dp"
+                             android:gravity="center"
+                             android:textSize="12sp"
+                             android:textColor="#8A93A8"
+                             android:fontFamily="sans-serif-medium"
+                             android:layout_weight="1"
+                             android:text="THU" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="0dp"
+                             android:gravity="center"
+                             android:textSize="12sp"
+                             android:textColor="#8A93A8"
+                             android:fontFamily="sans-serif-medium"
+                             android:layout_weight="1"
+                             android:text="FRI" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="0dp"
+                             android:gravity="center"
+                             android:textSize="12sp"
+                             android:textColor="#E5484D"
+                             android:fontFamily="sans-serif-medium"
+                             android:layout_weight="1"
+                             android:text="SAT" />
+
+                    </LinearLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                         android:layout_height="wrap_content"
+                         android:layout_width="match_parent"
+                         android:paddingEnd="8dp"
+                         android:nestedScrollingEnabled="false"
+                         android:paddingStart="8dp"
+                         android:id="@+id/rvCalendarGrid"
+                         android:overScrollMode="never" />
+
+                    <LinearLayout
+                         android:layout_height="wrap_content"
+                         android:layout_width="match_parent"
+                         android:gravity="center"
+                         android:orientation="horizontal"
+                         android:paddingTop="16dp">
+
+                        <View
+                             android:layout_height="9dp"
+                             android:layout_width="9dp"
+                             android:background="@drawable/bg_dot"
+                             android:backgroundTint="#EE6B72" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="wrap_content"
+                             android:layout_marginEnd="16dp"
+                             android:textSize="13sp"
+                             android:textColor="#8A93A8"
+                             android:layout_marginStart="6dp"
+                             android:text="Holiday" />
+
+                        <View
+                             android:layout_height="9dp"
+                             android:layout_width="9dp"
+                             android:background="@drawable/bg_dot"
+                             android:backgroundTint="#5C8DEB" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="wrap_content"
+                             android:layout_marginEnd="16dp"
+                             android:textSize="13sp"
+                             android:textColor="#8A93A8"
+                             android:layout_marginStart="6dp"
+                             android:text="Exam" />
+
+                        <View
+                             android:layout_height="9dp"
+                             android:layout_width="9dp"
+                             android:background="@drawable/bg_dot"
+                             android:backgroundTint="#F5A54A" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="wrap_content"
+                             android:layout_marginEnd="16dp"
+                             android:textSize="13sp"
+                             android:textColor="#8A93A8"
+                             android:layout_marginStart="6dp"
+                             android:text="Test" />
+
+                        <View
+                             android:layout_height="9dp"
+                             android:layout_width="9dp"
+                             android:background="@drawable/bg_dot"
+                             android:backgroundTint="#4CAF6A" />
+
+                        <TextView
+                             android:layout_height="wrap_content"
+                             android:layout_width="wrap_content"
+                             android:textSize="13sp"
+                             android:textColor="#8A93A8"
+                             android:layout_marginStart="6dp"
+                             android:text="School event" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:layout_marginTop="26dp"
+                 android:layout_marginBottom="10dp"
+                 android:layout_marginStart="20dp"
+                 android:layout_marginEnd="12dp"
+                 android:gravity="center_vertical"
+                 android:orientation="horizontal">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="0dp"
+                     android:layout_weight="1"
+                     android:textSize="20sp"
+                     android:textColor="@color/navy_blue"
+                     android:text="Events this month"
+                     android:textStyle="bold" />
+
+                <TextView
+                     android:id="@+id/tvSeeAll"
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:background="?attr/selectableItemBackgroundBorderless"
+                     android:clickable="true"
+                     android:focusable="true"
+                     android:padding="8dp"
+                     android:text="See all"
+                     android:textSize="14sp"
+                     android:textStyle="bold"
+                     android:textColor="#2A5BD7"
+                     android:visibility="gone" />
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:paddingEnd="16dp"
+                 android:nestedScrollingEnabled="false"
+                 android:paddingStart="16dp"
+                 android:id="@+id/rvMonthEvents"
+                 android:overScrollMode="never" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:visibility="gone"
+                 android:gravity="center"
+                 android:padding="24dp"
+                 android:textSize="13sp"
+                 android:textColor="#8A93A8"
+                 android:id="@+id/tvEventsEmpty"
+                 android:text="No events this month" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <ProgressBar
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:id="@+id/progressCalendarLoading"
+         android:layout_gravity="center" />
+
+</FrameLayout>

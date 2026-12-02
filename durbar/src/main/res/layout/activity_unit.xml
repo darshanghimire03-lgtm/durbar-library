@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="@color/white">
+
+    <FrameLayout
+         android:layout_height="46dp"
+         android:layout_width="46dp"
+         android:background="@drawable/circle_button_bg"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         android:layout_marginTop="16dp"
+         android:layout_marginStart="16dp"
+         android:id="@+id/btnBack">
+
+        <ImageView
+             android:layout_height="18dp"
+             android:layout_width="18dp"
+             android:src="@drawable/ic_back_arrow"
+             android:layout_gravity="center" />
+
+    </FrameLayout>
+
+    <TextView
+         xmlns:tools="http://schemas.android.com/tools"
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         android:ellipsize="end"
+         android:textSize="20sp"
+         app:layout_constraintStart_toEndOf="@id/btnBack"
+         android:textColor="@color/navy_blue"
+         app:layout_constraintBottom_toBottomOf="@id/btnBack"
+         android:layout_marginStart="14dp"
+         tools:text="Computer Science"
+         app:layout_constraintTop_toTopOf="@id/btnBack"
+         app:layout_constraintEnd_toStartOf="@id/btnUnitMenu"
+         android:layout_marginEnd="8dp"
+         android:maxLines="1"
+         android:id="@+id/tvUnitSubjectName"
+         android:textStyle="bold" />
+
+    <FrameLayout
+         android:layout_height="46dp"
+         android:layout_width="46dp"
+         android:background="@drawable/circle_button_bg"
+         app:layout_constraintTop_toTopOf="@id/btnBack"
+         app:layout_constraintBottom_toBottomOf="@id/btnBack"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:layout_marginEnd="16dp"
+         android:clickable="true"
+         android:focusable="true"
+         android:id="@+id/btnUnitMenu">
+
+        <ImageView
+             android:layout_height="20dp"
+             android:layout_width="20dp"
+             android:src="@drawable/ic_more_vert"
+             app:tint="@color/satin_blue"
+             android:layout_gravity="center" />
+
+    </FrameLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+         android:layout_height="0dp"
+         android:layout_width="match_parent"
+         android:paddingEnd="20dp"
+         android:paddingBottom="20dp"
+         android:clipToPadding="false"
+         android:paddingStart="20dp"
+         android:layout_marginTop="16dp"
+         app:layout_constraintBottom_toBottomOf="parent"
+         app:layout_constraintTop_toBottomOf="@id/btnBack"
+         android:id="@+id/rvUnits"
+         android:paddingTop="4dp" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:visibility="gone"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         android:textSize="16sp"
+         android:textColor="@color/text_hint"
+         app:layout_constraintEnd_toEndOf="parent"
+         app:layout_constraintBottom_toBottomOf="parent"
+         android:id="@+id/tvComingSoon"
+         android:text="Coming soon" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

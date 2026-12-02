@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:paddingStart="18dp"
+     android:paddingEnd="18dp"
+     android:paddingTop="18dp"
+     android:paddingBottom="18dp">
+
+    <TextView
+         android:layout_height="38dp"
+         android:layout_width="38dp"
+         android:background="@drawable/bg_rule_number"
+         android:gravity="center"
+         android:textColor="@color/satin_blue"
+         android:textSize="17sp"
+         android:textStyle="bold"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         android:id="@+id/tvSuggestionNumber" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="0dp"
+         android:layout_marginStart="16dp"
+         android:lineSpacingExtra="3dp"
+         android:textColor="@color/navy_blue"
+         android:textSize="16sp"
+         app:layout_constraintTop_toTopOf="parent"
+         app:layout_constraintStart_toEndOf="@id/tvSuggestionNumber"
+         app:layout_constraintEnd_toEndOf="parent"
+         android:id="@+id/tvSuggestionText" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

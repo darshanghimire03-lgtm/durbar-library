@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:background="@drawable/bg_event_dialog"
+     android:padding="20dp"
+     android:orientation="vertical">
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:gravity="center_vertical"
+         android:orientation="horizontal">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:orientation="vertical"
+             android:layout_weight="1">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:textSize="22sp"
+                 android:textColor="@color/navy_blue"
+                 android:id="@+id/tvDayTitle"
+                 android:textStyle="bold" />
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:textSize="14sp"
+                 android:textColor="#8A93A8"
+                 android:layout_marginTop="2dp"
+                 android:id="@+id/tvDaySub" />
+
+        </LinearLayout>
+
+        <TextView
+             android:layout_height="36dp"
+             android:layout_width="36dp"
+             android:background="@drawable/bg_day_close"
+             android:gravity="center"
+             android:clickable="true"
+             android:textSize="22sp"
+             android:textColor="@color/navy_blue"
+             android:layout_marginStart="12dp"
+             android:focusable="true"
+             android:id="@+id/btnDayCloseIcon"
+             android:text="×" />
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:clipToPadding="false"
+         android:layout_marginTop="16dp"
+         android:id="@+id/rvDayEvents" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:layout_marginBottom="8dp"
+         android:visibility="gone"
+         android:background="@drawable/bg_event_desc_card"
+         android:gravity="center"
+         android:padding="22dp"
+         android:textSize="15sp"
+         android:textColor="#8A93A8"
+         android:layout_marginTop="16dp"
+         android:id="@+id/tvDayEmpty"
+         android:text="No events on this day" />
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:orientation="horizontal"
+         android:layout_marginTop="6dp">
+
+        <TextView
+             android:layout_height="52dp"
+             android:layout_width="0dp"
+             android:background="@drawable/bg_event_btn_neutral"
+             android:gravity="center"
+             android:clickable="true"
+             android:textSize="15sp"
+             android:textColor="@color/navy_blue"
+             android:layout_weight="1"
+             android:focusable="true"
+             android:id="@+id/btnDayClose"
+             android:text="Close"
+             android:textStyle="bold" />
+
+        <TextView
+             android:layout_height="52dp"
+             android:layout_width="0dp"
+             android:visibility="gone"
+             android:clickable="true"
+             android:textSize="15sp"
+             android:textColor="@color/white"
+             android:layout_marginStart="12dp"
+             android:focusable="true"
+             android:background="@drawable/bg_event_btn_primary"
+             android:gravity="center"
+             android:layout_weight="1"
+             android:id="@+id/btnDayAdd"
+             android:text="Add event"
+             android:textStyle="bold" />
+
+    </LinearLayout>
+
+</LinearLayout>

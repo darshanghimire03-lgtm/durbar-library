@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:paddingEnd="16dp"
+     android:orientation="vertical"
+     android:paddingBottom="20dp"
+     android:paddingStart="16dp"
+     android:paddingTop="12dp">
+
+    <View
+         android:layout_height="4dp"
+         android:layout_width="40dp"
+         android:layout_marginBottom="16dp"
+         android:background="@drawable/bg_drag_handle"
+         android:layout_gravity="center_horizontal" />
+
+    <com.google.android.material.card.MaterialCardView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         app:cardElevation="0dp"
+         app:strokeWidth="0dp"
+         app:cardBackgroundColor="@color/white"
+         app:cardCornerRadius="16dp">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:gravity="center_vertical"
+             android:padding="14dp"
+             android:orientation="horizontal">
+
+            <com.google.android.material.card.MaterialCardView
+                 android:layout_height="48dp"
+                 android:layout_width="48dp"
+                 android:visibility="gone"
+                 android:layout_marginEnd="12dp"
+                 app:cardElevation="0dp"
+                 app:strokeWidth="0dp"
+                 app:cardCornerRadius="10dp"
+                 android:id="@+id/cardMsgSheetPhoto">
+
+                <ImageView
+                     android:layout_height="match_parent"
+                     android:layout_width="match_parent"
+                     android:scaleType="centerCrop"
+                     android:importantForAccessibility="no"
+                     android:id="@+id/ivMsgSheetPhoto" />
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:orientation="vertical"
+                 android:layout_weight="1">
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:ellipsize="end"
+                     android:textSize="12sp"
+                     android:textColor="@color/satin_blue"
+                     android:maxLines="1"
+                     android:id="@+id/tvMsgSheetMeta"
+                     android:textStyle="bold" />
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="match_parent"
+                     android:ellipsize="end"
+                     android:textSize="15sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginTop="2dp"
+                     android:maxLines="2"
+                     android:id="@+id/tvMsgSheetText" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:visibility="gone"
+         android:clickable="true"
+         app:cardElevation="0dp"
+         app:strokeWidth="0dp"
+         app:cardBackgroundColor="@color/white"
+         android:layout_marginTop="12dp"
+         app:cardCornerRadius="16dp"
+         android:focusable="true"
+         android:id="@+id/cardMsgSeen">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:paddingEnd="14dp"
+             android:gravity="center_vertical"
+             android:minHeight="56dp"
+             android:orientation="horizontal"
+             android:paddingBottom="8dp"
+             android:paddingStart="14dp"
+             android:paddingTop="8dp">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="0dp"
+                 android:ellipsize="end"
+                 android:textSize="15sp"
+                 android:textColor="@color/navy_blue"
+                 android:maxLines="1"
+                 android:layout_weight="1"
+                 android:id="@+id/tvMsgSeenLabel"
+                 android:textStyle="bold" />
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:gravity="center_vertical"
+                 android:orientation="horizontal">
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                     android:layout_height="28dp"
+                     android:layout_width="28dp"
+                     android:visibility="gone"
+                     android:scaleType="centerCrop"
+                     android:src="@drawable/ic_default_profile"
+                     app:civ_border_width="2dp"
+                     app:civ_border_color="@color/white"
+                     android:id="@+id/ivMsgSeenA" />
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                     android:layout_height="28dp"
+                     android:layout_width="28dp"
+                     android:visibility="gone"
+                     android:scaleType="centerCrop"
+                     android:src="@drawable/ic_default_profile"
+                     app:civ_border_width="2dp"
+                     app:civ_border_color="@color/white"
+                     android:layout_marginStart="-10dp"
+                     android:id="@+id/ivMsgSeenB" />
+
+            </LinearLayout>
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:textSize="14sp"
+                 android:textColor="@color/satin_blue"
+                 android:layout_marginStart="12dp"
+                 android:id="@+id/tvMsgSeenAll"
+                 android:text="See all"
+                 android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:orientation="horizontal"
+         android:layout_marginTop="12dp"
+         android:id="@+id/groupMsgQuick">
+
+        <com.google.android.material.card.MaterialCardView
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:layout_marginEnd="4dp"
+             android:clickable="true"
+             app:cardElevation="0dp"
+             app:strokeWidth="0dp"
+             app:cardBackgroundColor="@color/white"
+             app:cardCornerRadius="16dp"
+             android:layout_weight="1"
+             android:focusable="true"
+             android:id="@+id/rowMsgReply">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:gravity="center_horizontal"
+                 android:orientation="vertical"
+                 android:paddingBottom="12dp"
+                 android:paddingTop="14dp">
+
+                <FrameLayout
+                     android:layout_height="40dp"
+                     android:layout_width="40dp"
+                     android:background="@drawable/bg_sheet_icon_tile">
+
+                    <ImageView
+                         android:layout_height="22dp"
+                         android:layout_width="22dp"
+                         android:src="@drawable/ic_chat_reply"
+                         android:importantForAccessibility="no"
+                         app:tint="@color/satin_blue"
+                         android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="13sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginTop="8dp"
+                     android:text="Reply"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:layout_marginEnd="4dp"
+             android:clickable="true"
+             app:cardElevation="0dp"
+             app:strokeWidth="0dp"
+             app:cardBackgroundColor="@color/white"
+             android:layout_marginStart="4dp"
+             app:cardCornerRadius="16dp"
+             android:layout_weight="1"
+             android:focusable="true"
+             android:id="@+id/rowMsgForward">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:gravity="center_horizontal"
+                 android:orientation="vertical"
+                 android:paddingBottom="12dp"
+                 android:paddingTop="14dp">
+
+                <FrameLayout
+                     android:layout_height="40dp"
+                     android:layout_width="40dp"
+                     android:background="@drawable/bg_sheet_icon_tile">
+
+                    <ImageView
+                         android:layout_height="22dp"
+                         android:layout_width="22dp"
+                         android:src="@drawable/ic_chat_forward"
+                         android:importantForAccessibility="no"
+                         app:tint="@color/satin_blue"
+                         android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="13sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginTop="8dp"
+                     android:text="Forward"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:clickable="true"
+             app:cardElevation="0dp"
+             app:strokeWidth="0dp"
+             app:cardBackgroundColor="@color/white"
+             android:layout_marginStart="4dp"
+             app:cardCornerRadius="16dp"
+             android:layout_weight="1"
+             android:focusable="true"
+             android:id="@+id/rowMsgCopy">
+
+            <LinearLayout
+                 android:layout_height="wrap_content"
+                 android:layout_width="match_parent"
+                 android:gravity="center_horizontal"
+                 android:orientation="vertical"
+                 android:paddingBottom="12dp"
+                 android:paddingTop="14dp">
+
+                <FrameLayout
+                     android:layout_height="40dp"
+                     android:layout_width="40dp"
+                     android:background="@drawable/bg_sheet_icon_tile">
+
+                    <ImageView
+                         android:layout_height="22dp"
+                         android:layout_width="22dp"
+                         android:src="@drawable/ic_copy_text"
+                         android:importantForAccessibility="no"
+                         android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="wrap_content"
+                     android:textSize="13sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginTop="8dp"
+                     android:text="Copy"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+    <com.google.android.material.card.MaterialCardView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         app:cardElevation="0dp"
+         app:strokeWidth="0dp"
+         app:cardBackgroundColor="@color/white"
+         android:layout_marginTop="12dp"
+         app:cardCornerRadius="16dp"
+         android:id="@+id/groupMsgManage">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:orientation="vertical">
+
+            <LinearLayout
+                 android:layout_height="56dp"
+                 android:layout_width="match_parent"
+                 android:paddingEnd="14dp"
+                 android:background="?attr/selectableItemBackground"
+                 android:gravity="center_vertical"
+                 android:clickable="true"
+                 android:orientation="horizontal"
+                 android:paddingStart="14dp"
+                 android:focusable="true"
+                 android:id="@+id/rowMsgEdit">
+
+                <FrameLayout
+                     android:layout_height="36dp"
+                     android:layout_width="36dp"
+                     android:background="@drawable/bg_sheet_icon_tile">
+
+                    <ImageView
+                         android:layout_height="20dp"
+                         android:layout_width="20dp"
+                         android:src="@drawable/ic_edit"
+                         android:importantForAccessibility="no"
+                         android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="0dp"
+                     android:textSize="15sp"
+                     android:textColor="@color/navy_blue"
+                     android:layout_marginStart="14dp"
+                     android:layout_weight="1"
+                     android:text="Edit message"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <View
+                 android:layout_height="1dp"
+                 android:layout_width="match_parent"
+                 android:background="@color/field_border"
+                 android:layout_marginStart="64dp"
+                 android:id="@+id/dividerMsgA" />
+
+            <LinearLayout
+                 android:layout_height="56dp"
+                 android:layout_width="match_parent"
+                 android:paddingEnd="14dp"
+                 android:background="?attr/selectableItemBackground"
+                 android:gravity="center_vertical"
+                 android:clickable="true"
+                 android:orientation="horizontal"
+                 android:paddingStart="14dp"
+                 android:focusable="true"
+                 android:id="@+id/rowMsgDeleteMe">
+
+                <FrameLayout
+                     android:layout_height="36dp"
+                     android:layout_width="36dp"
+                     android:background="@drawable/bg_sheet_icon_tile">
+
+                    <ImageView
+                         android:layout_height="20dp"
+                         android:layout_width="20dp"
+                         android:src="@drawable/ic_delete"
+                         android:importantForAccessibility="no"
+                         android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="0dp"
+                     android:textSize="15sp"
+                     android:textColor="@color/brand_red"
+                     android:layout_marginStart="14dp"
+                     android:layout_weight="1"
+                     android:id="@+id/tvMsgDeleteMeLabel"
+                     android:text="Delete for you"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <View
+                 android:layout_height="1dp"
+                 android:layout_width="match_parent"
+                 android:background="@color/field_border"
+                 android:layout_marginStart="64dp"
+                 android:id="@+id/dividerMsgB" />
+
+            <LinearLayout
+                 android:layout_height="56dp"
+                 android:layout_width="match_parent"
+                 android:paddingEnd="14dp"
+                 android:background="?attr/selectableItemBackground"
+                 android:gravity="center_vertical"
+                 android:clickable="true"
+                 android:orientation="horizontal"
+                 android:paddingStart="14dp"
+                 android:focusable="true"
+                 android:id="@+id/rowMsgDeleteAll">
+
+                <FrameLayout
+                     android:layout_height="36dp"
+                     android:layout_width="36dp"
+                     android:background="@drawable/bg_sheet_icon_tile">
+
+                    <ImageView
+                         android:layout_height="20dp"
+                         android:layout_width="20dp"
+                         android:src="@drawable/ic_delete"
+                         android:importantForAccessibility="no"
+                         android:layout_gravity="center" />
+
+                </FrameLayout>
+
+                <TextView
+                     android:layout_height="wrap_content"
+                     android:layout_width="0dp"
+                     android:textSize="15sp"
+                     android:textColor="@color/brand_red"
+                     android:layout_marginStart="14dp"
+                     android:layout_weight="1"
+                     android:text="Delete permanently"
+                     android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:clickable="true"
+         app:cardElevation="0dp"
+         app:strokeWidth="0dp"
+         app:cardBackgroundColor="@color/white"
+         android:layout_marginTop="12dp"
+         app:cardCornerRadius="16dp"
+         android:focusable="true"
+         android:id="@+id/btnMsgCancel">
+
+        <TextView
+             android:layout_height="52dp"
+             android:layout_width="match_parent"
+             android:gravity="center"
+             android:textSize="15sp"
+             android:textColor="@color/satin_blue"
+             android:text="Cancel"
+             android:textStyle="bold" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>
